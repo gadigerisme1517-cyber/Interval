@@ -14,16 +14,24 @@ const FIX = { 'Krishna': 'Krishna (Telugu actor)', 'Balakrishna': 'Nandamuri Bal
   'Naresh': 'Naresh (actor)', 'Rohini': 'Rohini (actress)', 'Nassar': 'Nassar', 'Annapurna': 'Annapurna (actress)', 'Sobhan Babu': 'Sobhan Babu', 'Kanta Rao': 'Kanta Rao' };
 const cands = n => [...new Set([FIX[n], n + ' (actor)', n + ' (actress)', n + ' (Telugu actor)', n].filter(Boolean))];
 const ok = d => /actor|actress|film|cinema|comedian|politician/i.test(d || '');
+const T0 = Date.now();
+let calls = 0;
 async function q(params) {
-  for (let a = 0; a < 6; a++) {
-    try { const r = await fetch(API + '?' + new URLSearchParams({ format: 'json', formatversion: '2', redirects: '1', maxlag: '5', ...params }), { headers: { 'User-Agent': UA } });
-      if (r.ok) { const j = await r.json(); if (!j.error) return j; } } catch (e) {}
-    await sleep(3000 * (a + 1));
+  for (let a = 0; a < 3; a++) {
+    calls++;
+    try { const r = await fetch(API + '?' + new URLSearchParams({ format: 'json', formatversion: '2', redirects: '1', ...params }), { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
+      const txt = await r.text();
+      if (calls <= 3) console.log('debug', r.status, txt.slice(0, 300));
+      if (r.ok) { const j = JSON.parse(txt); if (!j.error) return j; console.log('api error', JSON.stringify(j.error).slice(0, 200)); }
+      else console.log('http', r.status);
+    } catch (e) { console.log('fetch failed', String(e).slice(0, 160)); }
+    await sleep(2000 * (a + 1));
   }
   return null;
 }
 const out = {}, miss = [];
 for (const [name] of people) {
+  if (Date.now() - T0 > 9 * 60 * 1000) { miss.push(name + ' (time budget)'); continue; }
   let got = null;
   for (const t of cands(name)) {
     const j = await q({ action: 'query', prop: 'pageimages|description', piprop: 'name', pilicense: 'free', titles: t });
