@@ -90,7 +90,7 @@ const CANON = new Map();
   ['Nandamuri Balakrishna', 'Balakrishna', 'N. Balakrishna'],
   ['Nagarjuna', 'Akkineni Nagarjuna', 'Nagarjuna Akkineni'],
   ['Venkatesh', 'Venkatesh Daggubati', 'Daggubati Venkatesh', 'Victory Venkatesh'],
-  ['Chiranjeevi', 'Konidela Chiranjeevi', 'Megastar Chiranjeevi', 'Chiranjeevi Konidela'],
+  ['Chiranjeevi', 'Konidela Chiranjeevi', 'Megastar Chiranjeevi', 'Chiranjeevi Konidela', 'Konidela Siva Shankaravaraprasad', 'Konidela Siva Sankara Vara Prasad'],
   ['Mahesh Babu', 'Ghattamaneni Mahesh Babu', 'Mahesh Babu Ghattamaneni'],
   ['Pawan Kalyan', 'Konidela Pawan Kalyan'],
   ['Ram Charan', 'Ram Charan Teja', 'Konidela Ram Charan'],
@@ -209,7 +209,10 @@ async function main() {
     }
     console.log(`Wikidata: ${wd.length} films read, ${added} added, ${grown} casts extended`);
   }
-  for (const f of all) { f.c = [...new Set(f.c.map(canon))]; f.d = [...new Set(f.d.map(canon))]; }
+  // one spelling per person inside a film: "Shruti Hassan" = "Shruti Haasan", "Chakraborthy" = "Chakraborty"
+  const near = n => n.toLowerCase().replace(/[^a-z]/g, '').replace(/h/g, '').replace(/y/g, 'i').replace(/(.)\1+/g, '$1');
+  const uniq = l => { const seen = new Set(); return l.map(canon).filter(n => { const k = near(n); if (!k || seen.has(k)) return false; seen.add(k); return true; }); };
+  for (const f of all) { f.c = uniq(f.c); f.d = uniq(f.d); }
   // de-duplicate on title + year; prefer year pages, then the record with the most cast
   const key = f => skel(f.t) + ':' + f.y;
   const score = f => (f.src === 'year' ? 100 : 0) + f.c.length + (f.d.length ? 5 : 0);
