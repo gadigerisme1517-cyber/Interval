@@ -9,7 +9,7 @@ List_of_Telugu_films_of_1947.html: 6 films
 List_of_Telugu_films_of_1948.html: 8 films
 List_of_Telugu_films_of_1949.html: 7 films
 List_of_Telugu_films_of_1950.html: 16 films
-List_of_Telugu_films_of_1951.html: 0 films
+List_of_Telugu_films_of_1951.html: 19 films
 List_of_Telugu_films_of_1952.html: 19 films
 List_of_Telugu_films_of_1953.html: 21 films
 List_of_Telugu_films_of_1954.html: 25 films
@@ -71,7 +71,7 @@ List_of_Telugu_films_of_2009.html: 58 films
 List_of_Telugu_films_of_2010.html: 98 films
 List_of_Telugu_films_of_2011.html: 87 films
 List_of_Telugu_films_of_2012.html: 105 films
-List_of_Telugu_films_of_2013.html: 117 films
+List_of_Telugu_films_of_2013.html: 116 films
 List_of_Telugu_films_of_2014.html: 131 films
 List_of_Telugu_films_of_2015.html: 112 films
 List_of_Telugu_films_of_2016.html: 124 films
@@ -86,16 +86,8 @@ List_of_Telugu_films_of_2024.html: 263 films
 List_of_Telugu_films_of_2025.html: 194 films
 List_of_Telugu_films_of_2026.html: 187 films
 List_of_Telugu_films_of_2027.html: 12 films
-List_of_Telugu_films_of_the_1930s.html: 35 films
-List_of_Telugu_films_of_the_1940s.html: 0 films
-List_of_Telugu_films_of_the_1950s.html: 0 films
-List_of_Telugu_films_of_the_1960s.html: 0 films
-List_of_Telugu_films_of_the_1970s.html: 0 films
-List_of_Telugu_films_of_the_1980s.html: 0 films
-List_of_Telugu_films_of_the_1990s.html: 0 films
-List_of_Telugu_films_of_the_2000s.html: 0 films
-List_of_Telugu_films_of_the_2010s.html: 0 films
-List_of_Telugu_films_of_the_2020s.html: 0 films
+List_of_Telugu_films_of_the_1930s.html: 81 films
+Wikidata: 5155 films read, 714 added, 349 gaps filled
 
-Done: 5380 films from 98 pages -> /home/runner/work/Interval/Interval/films.json
-By decade: {"1930":33,"1940":89,"1950":199,"1960":327,"1970":416,"1980":742,"1990":514,"2000":817,"2010":1152,"2020":1091}
+Done: 6142 films from 89 pages -> /home/runner/work/Interval/Interval/films.json
+By decade: {"1930":98,"1940":104,"1950":271,"1960":394,"1970":445,"1980":821,"1990":573,"2000":924,"2010":1270,"2020":1242}

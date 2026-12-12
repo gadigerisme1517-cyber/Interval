@@ -1,13 +1,4 @@
 List of Telugu films of the 1930s: 169307 bytes
-List of Telugu films of the 1940s: 227823 bytes
-List of Telugu films of the 1950s: 227823 bytes
-List of Telugu films of the 1960s: 227823 bytes
-List of Telugu films of the 1970s: 227823 bytes
-List of Telugu films of the 1980s: 227823 bytes
-List of Telugu films of the 1990s: 227823 bytes
-List of Telugu films of the 2000s: 227823 bytes
-List of Telugu films of the 2010s: 227823 bytes
-List of Telugu films of the 2020s: 227823 bytes
 List of Telugu films of 1931: MISSING
 List of Telugu films of 1932: MISSING
 List of Telugu films of 1933: MISSING
@@ -105,3 +96,13 @@ List of Telugu films of 2024: 648803 bytes
 List of Telugu films of 2025: 543106 bytes
 List of Telugu films of 2026: 520569 bytes
 List of Telugu films of 2027: 140048 bytes
+wikidata 1930s: 88 films
+wikidata 1940s: 91 films
+wikidata 1950s: 249 films
+wikidata 1960s: 345 films
+wikidata 1970s: 401 films
+wikidata 1980s: 709 films
+wikidata 1990s: 494 films
+wikidata 2000s: 773 films
+wikidata 2010s: 1061 films
+wikidata 2020s: 944 films
