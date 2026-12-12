@@ -79,6 +79,48 @@ function grid(tableHtml) {
 }
 
 const has = (s, ...w) => w.some(x => s.includes(x));
+// One spelling per star, so "Venkatesh Daggubati", "Daggubati Venkatesh" and "Venkatesh" are one person.
+const tok = n => n.toLowerCase().normalize('NFKD').replace(/[^a-z ]/g, ' ').split(/\s+/).filter(Boolean).sort().join(' ');
+const CANON = new Map();
+[
+  ['N. T. Rama Rao', 'N.T. Rama Rao', 'NTR', 'Nandamuri Taraka Rama Rao', 'N. T. R.'],
+  ['N. T. Rama Rao Jr.', 'Jr. NTR', 'Jr NTR', 'NTR Jr.', 'NTR Jr', 'N. T. Rama Rao Jr', 'Junior NTR', 'Nandamuri Taraka Rama Rao Jr.'],
+  ['Akkineni Nageswara Rao', 'ANR', 'A. Nageswara Rao'],
+  ['Krishna', 'Ghattamaneni Krishna', 'Superstar Krishna', 'Ghattamaneni Siva Rama Krishna'],
+  ['Nandamuri Balakrishna', 'Balakrishna', 'N. Balakrishna'],
+  ['Nagarjuna', 'Akkineni Nagarjuna', 'Nagarjuna Akkineni'],
+  ['Venkatesh', 'Venkatesh Daggubati', 'Daggubati Venkatesh', 'Victory Venkatesh'],
+  ['Chiranjeevi', 'Konidela Chiranjeevi', 'Megastar Chiranjeevi', 'Chiranjeevi Konidela'],
+  ['Mahesh Babu', 'Ghattamaneni Mahesh Babu', 'Mahesh Babu Ghattamaneni'],
+  ['Pawan Kalyan', 'Konidela Pawan Kalyan'],
+  ['Ram Charan', 'Ram Charan Teja', 'Konidela Ram Charan'],
+  ['Allu Arjun', 'Allu Arjun Kumar'],
+  ['Naga Chaitanya', 'Akkineni Naga Chaitanya', 'Naga Chaitanya Akkineni', 'Chay Akkineni'],
+  ['Akhil Akkineni', 'Akhil'],
+  ['Samantha Ruth Prabhu', 'Samantha', 'Samantha Akkineni', 'Samantha Prabhu'],
+  ['Sai Durgha Tej', 'Sai Dharam Tej', 'Sai Tej', 'Sai Dharam Teja'],
+  ['Mohan Babu', 'Manchu Mohan Babu', 'M. Mohan Babu'],
+  ['Rana Daggubati', 'Daggubati Rana'],
+  ['Nandamuri Kalyan Ram', 'Kalyan Ram', 'N. Kalyan Ram'],
+  ['Tamannaah Bhatia', 'Tamannaah', 'Tamanna', 'Tamanna Bhatia'],
+  ['Ramya Krishnan', 'Ramya Krishna'],
+  ['Vijayashanti', 'Vijayashanthi', 'Vijaya Shanthi'],
+  ['Trisha', 'Trisha Krishnan'],
+  ['Shriya Saran', 'Shriya', 'Shreya Saran'],
+  ['Kajal Aggarwal', 'Kajal Agarwal'],
+  ['Bhumika Chawla', 'Bhumika', 'Bhoomika Chawla'],
+  ['Nithya Menen', 'Nithya Menon'],
+  ['Srikanth', 'Meka Srikanth'],
+  ['Jagapati Babu', 'Jagapathi Babu'],
+  ['Rajasekhar', 'Dr. Rajasekhar'],
+  ['Gopichand', 'Tottempudi Gopichand'],
+  ['Nithiin', 'Nithin'],
+  ['Vijay Deverakonda', 'Vijay Devarakonda'],
+  ['Prabhas', 'Prabhas Raju', 'Uppalapati Prabhas'],
+  ['Ravi Teja', 'Raviteja'],
+  ['Nani', 'Ghanta Naveen Babu'],
+].forEach(([c, ...a]) => [c, ...a].forEach(x => CANON.set(tok(x), c)));
+const canon = n => CANON.get(tok(n)) || n.trim();
 // Spelling-proof key: "Chatrapathi" = "Chhatrapati", "Baahubali 2: The Conclusion" = "Baahubali: The Conclusion".
 const skel = t => t.toLowerCase().replace(/\(.*?\)/g, '').replace(/\bthe\b|\bpart\b|[0-9]/g, '').replace(/[^a-z]/g, '').replace(/h/g, '').replace(/(.)\1+/g, '$1');
 const splitNames = s => s.split(/\n|,|;|\band\b/).map(x => x.replace(/\(.*?\)/g, '').trim()).filter(x => x && x.length > 1 && !/^(n\/a|tba|tbd|-)$/i.test(x));
@@ -102,13 +144,15 @@ function parse(html, pageYear) {
       if (uniq.length === 1) { const tx = text(uniq[0].html); const yy = yearIn(tx); if (yy && tx.length < 12) headingYear = yy; continue; }
       const tc = r[iT]; if (!tc || (tc.th && r.every(c => c && c.th))) continue;
       let title = text(tc.html).split('\n')[0].replace(/[†‡*]+$/, '').trim();
+      const lm = tc.html.match(/<a[^>]*href="\/wiki\/([^"#?]+)"/i);
+      const wiki = lm && !/^(File|Category|Help|Special|Template):/.test(lm[1]) ? decodeURIComponent(lm[1]).replace(/_/g, ' ') : '';
       if (!title || title.length > 90 || /^(title|film)$/i.test(title)) continue;
       const year = (iY >= 0 && r[iY] && yearIn(text(r[iY].html))) || (iO >= 0 && r[iO] && yearIn(text(r[iO].html))) || headingYear || pageYear;
       if (!year) continue;
       const director = iD >= 0 && r[iD] ? splitNames(text(r[iD].html)).slice(0, 3) : [];
-      const cast = iC >= 0 && r[iC] ? splitNames(text(r[iC].html)).slice(0, 12) : [];
+      const cast = iC >= 0 && r[iC] ? splitNames(text(r[iC].html)) : [];
       const genres = iG >= 0 && r[iG] ? text(r[iG].html).split(/[\n,/]/).map(x => x.trim()).filter(Boolean).slice(0, 3) : [];
-      films.push({ t: title, y: year, d: director, c: cast, ...(genres.length ? { g: genres } : {}) });
+      films.push({ t: title, y: year, d: director, c: cast, ...(wiki ? { w: wiki } : {}), ...(genres.length ? { g: genres } : {}) });
     }
   }
   return films;
@@ -141,29 +185,37 @@ async function main() {
       await sleep(1200);
     }
   }
-  // Wikidata adds the films the Wikipedia lists miss, and fills empty cast or director.
+  // Full casts. Each film's own Wikipedia article (infobox + Cast section, cameos included)
+  // and Wikidata are merged in as a union, never capped. Wikidata also adds missing films.
   if (process.argv.includes('--from-raw')) {
-    const { readdirSync, readFileSync } = await import('node:fs');
+    const { readdirSync, readFileSync, existsSync } = await import('node:fs');
     const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'raw');
+    const union = (a, b) => { const k = new Set(a.map(tok)); for (const x of b) if (x && !k.has(tok(x))) { k.add(tok(x)); a.push(x); } return a; };
+    const artFile = join(dir, 'articles.json');
+    if (existsSync(artFile)) {
+      const art = JSON.parse(readFileSync(artFile, 'utf8')); let n = 0;
+      for (const f of all) { const a = f.w && art[f.w]; if (!a) continue; union(f.c, a.c || []); if (!f.d.length && a.d && a.d.length) f.d = a.d.slice(0, 3); n++; }
+      console.log(`Articles: full cast merged for ${n} films`);
+    }
     const wd = readdirSync(dir).filter(f => /^wikidata-\d+\.json$/.test(f)).flatMap(f => JSON.parse(readFileSync(join(dir, f), 'utf8')));
-    const base = skel;
-    const have = new Map(); all.forEach(f => { for (const dy of [-1, 0, 1]) { const k = base(f.t) + ':' + (f.y + dy); if (!have.has(k)) have.set(k, f); } });
-    let added = 0, filled = 0;
+    const have = new Map(); all.forEach(f => { for (const dy of [-1, 0, 1]) { const k = skel(f.t) + ':' + (f.y + dy); if (!have.has(k)) have.set(k, f); } });
+    let added = 0, grown = 0;
     for (const w of wd) {
       if (!w.t || !w.y || /^Q\d+$/.test(w.t)) continue;
-      const hit = have.get(base(w.t) + ':' + w.y);
-      if (hit) { if (!hit.c.length && w.c.length) { hit.c = w.c.slice(0, 12); filled++; } if (!hit.d.length && w.d.length) { hit.d = w.d.slice(0, 3); filled++; } continue; }
-      const f = { t: w.t.replace(/\s*\((\d{4} )?film\)$/i, ''), y: w.y, d: w.d.slice(0, 3), c: w.c.slice(0, 12), src: 'wikidata' };
-      all.push(f); added++; for (const dy of [-1, 0, 1]) have.set(base(f.t) + ':' + (f.y + dy), f);
+      const hit = have.get(skel(w.t) + ':' + w.y);
+      if (hit) { const n0 = hit.c.length; union(hit.c, w.c); if (hit.c.length > n0) grown++; if (!hit.d.length && w.d.length) hit.d = w.d.slice(0, 3); continue; }
+      const f = { t: w.t.replace(/\s*\((\d{4} )?film\)$/i, ''), y: w.y, d: w.d.slice(0, 3), c: [...w.c], src: 'wikidata' };
+      all.push(f); added++; for (const dy of [-1, 0, 1]) have.set(skel(f.t) + ':' + (f.y + dy), f);
     }
-    console.log(`Wikidata: ${wd.length} films read, ${added} added, ${filled} gaps filled`);
+    console.log(`Wikidata: ${wd.length} films read, ${added} added, ${grown} casts extended`);
   }
+  for (const f of all) { f.c = [...new Set(f.c.map(canon))]; f.d = [...new Set(f.d.map(canon))]; }
   // de-duplicate on title + year; prefer year pages, then the record with the most cast
   const key = f => skel(f.t) + ':' + f.y;
   const score = f => (f.src === 'year' ? 100 : 0) + f.c.length + (f.d.length ? 5 : 0);
   const map = new Map();
   for (const f of all) { const k = key(f); const o = map.get(k); if (!o || score(f) > score(o)) map.set(k, f); }
-  const films = [...map.values()].map(({ src, ...f }) => f).sort((a, b) => a.y - b.y || a.t.localeCompare(b.t));
+  const films = [...map.values()].map(({ src, w, ...f }) => f).sort((a, b) => a.y - b.y || a.t.localeCompare(b.t));
   const byDecade = {}; films.forEach(f => { const d = Math.floor(f.y / 10) * 10; byDecade[d] = (byDecade[d] || 0) + 1; });
   writeFileSync(OUT, JSON.stringify({ source: 'Wikipedia, CC BY-SA 4.0', built: new Date().toISOString(), count: films.length, films }));
   console.log(`\nDone: ${films.length} films from ${pages} pages -> ${OUT}`);
