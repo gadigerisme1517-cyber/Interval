@@ -46,6 +46,7 @@ for (const x of titles) {
   if (ok) { posters[x[0]] = short(ok.thumbnail.source); pk++; }
 }
 console.log('posters', pk, 'of', titles.length);
+writeFileSync('media.json', JSON.stringify({ built: new Date().toISOString(), source: 'Wikipedia lead images', posters, faces: {} }));
 // Faces
 const indian = d => /(Indian|Telugu|Tamil|Kannada|Malayalam|Hindi|Bollywood|Tollywood)/i.test(d || '') && /(actor|actress|comedian|film|director|cinematographer|singer|producer|screenwriter|politician|dancer|composer|writer)/i.test(d || '');
 const pc = n => [...new Set([FIX[n], n, n + ' (actor)', n + ' (actress)', n + ' (director)'].filter(Boolean))];
