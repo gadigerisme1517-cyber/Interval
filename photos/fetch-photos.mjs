@@ -64,7 +64,7 @@ for (const [name, p] of Object.entries(pick)) {
   const ip = finfo['File:' + p.file] || finfo['File:' + p.file.replace(/_/g, ' ')];
   if (!ip) { miss.push(name + ' (no file info)'); continue; }
   const m = ip.extmetadata || {}, lic = strip(m.LicenseShortName);
-  if (!/^(CC|Public domain|PD|GFDL)/i.test(lic)) { miss.push(name + ' (licence: ' + lic + ')'); continue; }
+  if (!/^(CC|Public domain|PD|GFDL|GODL)/i.test(lic)) { miss.push(name + ' (licence: ' + lic + ')'); continue; }
   out[name] = { src: ip.thumburl || ip.url, page: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.page.replace(/ /g, '_')), file: ip.descriptionurl, author: strip(m.Artist).slice(0, 120), license: lic };
   console.log('ok', name, '->', p.file, '|', lic);
 }
