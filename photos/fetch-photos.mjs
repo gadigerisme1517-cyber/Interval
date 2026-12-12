@@ -21,34 +21,52 @@ async function q(params) {
     calls++;
     try { const r = await fetch(API + '?' + new URLSearchParams({ format: 'json', formatversion: '2', redirects: '1', ...params }), { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
       const txt = await r.text();
-      if (calls <= 3) console.log('debug', r.status, txt.slice(0, 300));
+      
       if (r.ok) { const j = JSON.parse(txt); if (!j.error) return j; console.log('api error', JSON.stringify(j.error).slice(0, 200)); }
-      else console.log('http', r.status);
+      else { console.log('http', r.status); if (r.status === 429) await sleep(30000); }
     } catch (e) { console.log('fetch failed', String(e).slice(0, 160)); }
     await sleep(2000 * (a + 1));
   }
   return null;
 }
 const out = {}, miss = [];
-for (const [name] of people) {
-  if (Date.now() - T0 > 9 * 60 * 1000) { miss.push(name + ' (time budget)'); continue; }
-  let got = null;
-  for (const t of cands(name)) {
-    const j = await q({ action: 'query', prop: 'pageimages|description', piprop: 'name', pilicense: 'free', titles: t });
-    const pg = j && j.query && j.query.pages && j.query.pages[0];
-    if (pg && !pg.missing && pg.pageimage && ok(pg.description)) { got = { page: pg.title, file: pg.pageimage }; break; }
-    await sleep(400);
+// Batch every candidate title into a few requests (50 per call) so Wikipedia never rate-limits us.
+const allTitles = [...new Set(people.flatMap(([n]) => cands(n)))];
+const info = {};
+async function batch(params, titles) {
+  for (let i = 0; i < titles.length; i += 50) {
+    let j = null;
+    for (let a = 0; a < 5 && !j; a++) { j = await q({ ...params, titles: titles.slice(i, i + 50).join('|') }); if (!j) await sleep(20000 * (a + 1)); }
+    if (!j) continue;
+    const back = {}; (j.query.normalized || []).forEach(x => back[x.to] = x.from); (j.query.redirects || []).forEach(x => back[x.to] = back[x.from] || x.from);
+    for (const pg of j.query.pages || []) { info[pg.title] = pg; if (back[pg.title]) info[back[pg.title]] = pg; if (back[back[pg.title]]) info[back[back[pg.title]]] = pg; }
+    await sleep(2500);
   }
-  if (!got) { miss.push(name); continue; }
-  const k = await q({ action: 'query', prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlwidth: '480', titles: 'File:' + got.file });
-  const ip = k && k.query && k.query.pages && k.query.pages[0] && k.query.pages[0].imageinfo && k.query.pages[0].imageinfo[0];
-  if (!ip) { miss.push(name); continue; }
-  const m = ip.extmetadata || {}, strip = v => String(v && v.value || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-  const lic = strip(m.LicenseShortName);
+}
+await batch({ action: 'query', prop: 'pageimages|description', piprop: 'name', pilicense: 'free' }, allTitles);
+const pick = {};
+for (const [name] of people) {
+  const t = cands(name).find(t => { const pg = info[t]; return pg && !pg.missing && pg.pageimage && ok(pg.description); });
+  if (t) pick[name] = { page: info[t].title, file: info[t].pageimage }; else miss.push(name);
+}
+const files = [...new Set(Object.values(pick).map(p => 'File:' + p.file))];
+const finfo = {};
+for (let i = 0; i < files.length; i += 50) {
+  let j = null;
+  for (let a = 0; a < 5 && !j; a++) { j = await q({ action: 'query', prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlwidth: '480', titles: files.slice(i, i + 50).join('|') }); if (!j) await sleep(20000 * (a + 1)); }
+  if (!j) continue;
+  const back = {}; (j.query.normalized || []).forEach(x => back[x.to] = x.from);
+  for (const pg of j.query.pages || []) { const ip = pg.imageinfo && pg.imageinfo[0]; if (!ip) continue; finfo[pg.title] = ip; if (back[pg.title]) finfo[back[pg.title]] = ip; }
+  await sleep(2500);
+}
+const strip = v => String(v && v.value || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+for (const [name, p] of Object.entries(pick)) {
+  const ip = finfo['File:' + p.file] || finfo['File:' + p.file.replace(/_/g, ' ')];
+  if (!ip) { miss.push(name + ' (no file info)'); continue; }
+  const m = ip.extmetadata || {}, lic = strip(m.LicenseShortName);
   if (!/^(CC|Public domain|PD|GFDL)/i.test(lic)) { miss.push(name + ' (licence: ' + lic + ')'); continue; }
-  out[name] = { src: ip.thumburl || ip.url, page: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(got.page.replace(/ /g, '_')), file: ip.descriptionurl, author: strip(m.Artist).slice(0, 120), license: lic };
-  console.log('ok', name, '->', got.file, '|', lic);
-  await sleep(500);
+  out[name] = { src: ip.thumburl || ip.url, page: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.page.replace(/ /g, '_')), file: ip.descriptionurl, author: strip(m.Artist).slice(0, 120), license: lic };
+  console.log('ok', name, '->', p.file, '|', lic);
 }
 writeFileSync('star-photos.json', JSON.stringify({ built: new Date().toISOString(), source: 'Wikimedia Commons via Wikipedia, free licences only', photos: out, missing: miss }, null, 1));
 console.log(`\n${Object.keys(out).length} photos, ${miss.length} missing:`, miss.join(', '));
