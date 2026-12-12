@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T10:06:14.762Z",
+ "built": "2026-12-12T10:07:15.075Z",
  "source": "Wikimedia Commons via Wikipedia, free licences only",
  "photos": {
   "N. T. Rama Rao": {
@@ -37,6 +37,13 @@
    "author": "Bollywood Hungama",
    "license": "CC BY 3.0"
   },
+  "Balakrishna": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Padma_Bhushan_Award_to_Shri_Nandamuri_Balakrishna_at_the_Rashtrapati_Bhavan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Nandamuri_Balakrishna",
+   "file": "https://commons.wikimedia.org/wiki/File:Padma_Bhushan_Award_to_Shri_Nandamuri_Balakrishna_at_the_Rashtrapati_Bhavan_(cropped).jpg",
+   "author": "President's Secretariat",
+   "license": "GODL-India"
+  },
   "Nagarjuna": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Nagarjuna_Akkineni_at_ANR_Awards.jpg/500px-Nagarjuna_Akkineni_at_ANR_Awards.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://en.wikipedia.org/wiki/Nagarjuna_(actor)",
@@ -57,6 +64,13 @@
    "file": "https://commons.wikimedia.org/wiki/File:Mohan_Babu_Manchu.jpg",
    "author": "Ravikrishnam",
    "license": "CC BY-SA 4.0"
+  },
+  "Rajasekhar": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Rajashekhar_on_October_26%2C_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Rajasekhar_(actor)",
+   "file": "https://commons.wikimedia.org/wiki/File:Rajashekhar_on_October_26,_2015_(cropped).jpg",
+   "author": "Prime Minister's Office",
+   "license": "GODL-India"
   },
   "Jagapathi Babu": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Jagapathi_Babu_at_62nd_Filmfare_awards_south.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -85,6 +99,13 @@
    "file": "https://commons.wikimedia.org/wiki/File:Mahesh_Babu_in_Spyder_(cropped).jpg",
    "author": "http://www.princemahesh.com/ http://www.princemahesh.com/new/wp-content/gallery/spyder-stills/mahesh-babu-spyder-stills-",
    "license": "CC BY-SA 4.0"
+  },
+  "Pawan Kalyan": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Shri_Konidela_Pawan_Kalyan.jpg/500px-Shri_Konidela_Pawan_Kalyan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Pawan_Kalyan",
+   "file": "https://commons.wikimedia.org/wiki/File:Shri_Konidela_Pawan_Kalyan.jpg",
+   "author": "Prime Minister's Office",
+   "license": "GODL-India"
   },
   "NTR Jr": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/NTR_Jr._%282026%29.jpg/500px-NTR_Jr._%282026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -211,6 +232,13 @@
    "file": "https://commons.wikimedia.org/wiki/File:Vishwak_Sen_(cropped)_(cropped).jpg",
    "author": "Arif Minhaz",
    "license": "CC BY-SA 4.0"
+  },
+  "Savitri": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Savitri_2011_stamp_of_India_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Savitri_(actress)",
+   "file": "https://commons.wikimedia.org/wiki/File:Savitri_2011_stamp_of_India_(cropped).jpg",
+   "author": "India Post, Government of India",
+   "license": "GODL-India"
   },
   "Jamuna": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Jamuna_Telugu_Actress.jpg/500px-Jamuna_Telugu_Actress.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -499,6 +527,20 @@
    "author": "Pranayraj1985",
    "license": "CC BY-SA 4.0"
   },
+  "Allu Ramalingaiah": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Allu_Ramalingaiah_2013_stamp_of_India.jpg/500px-Allu_Ramalingaiah_2013_stamp_of_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Allu_Ramalingaiah",
+   "file": "https://commons.wikimedia.org/wiki/File:Allu_Ramalingaiah_2013_stamp_of_India.jpg",
+   "author": "India Post, Government of India",
+   "license": "GODL-India"
+  },
+  "Murali Mohan": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Chandrababu_Naidu_called_on_the_Union_Minister_for_Water_Resources%2C_River_Development_and_Ganga_Rejuvenation%2C_Sushri_Uma_Bharati%2C_in_New_Delhi._The_Union_Minister_for_Civil_Aviation_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Murali_Mohan",
+   "file": "https://commons.wikimedia.org/wiki/File:Chandrababu_Naidu_called_on_the_Union_Minister_for_Water_Resources,_River_Development_and_Ganga_Rejuvenation,_Sushri_Uma_Bharati,_in_New_Delhi._The_Union_Minister_for_Civil_Aviation_(cropped).jpg",
+   "author": "Ministry of Water Resources, River Development and Ganga Rejuvenation",
+   "license": "GODL-India"
+  },
   "Chandra Mohan": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Chandra-mohan-stills-tollywoodtv_%285%29.jpg/500px-Chandra-mohan-stills-tollywoodtv_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://en.wikipedia.org/wiki/Chandra_Mohan_(Telugu_actor)",
@@ -540,6 +582,13 @@
    "file": "https://commons.wikimedia.org/wiki/File:Nassar_at_Oru_Kadhai_Sollattumaa_Audio_Launch_(cropped).jpg",
    "author": "Sriram Narasimhan Silverscreen Media Inc. (https://silverscreen.in)",
    "license": "CC BY-SA 3.0"
+  },
+  "Sarath Babu": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sarath_Babu_IFFI_2009.jpg/500px-Sarath_Babu_IFFI_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Sarath_Babu",
+   "file": "https://commons.wikimedia.org/wiki/File:Sarath_Babu_IFFI_2009.jpg",
+   "author": "Ministry of Information and Broadcasting",
+   "license": "GODL-India"
   },
   "Gollapudi Maruti Rao": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gollapudi_Maruthi_Rao%2C_December_2007.jpg/500px-Gollapudi_Maruthi_Rao%2C_December_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -635,13 +684,6 @@
   "Prabhakar Reddy",
   "Satya",
   "Rahul Ramakrishna",
-  "Naresh",
-  "Balakrishna (licence: GODL-India)",
-  "Rajasekhar (licence: GODL-India)",
-  "Pawan Kalyan (licence: GODL-India)",
-  "Savitri (licence: GODL-India)",
-  "Allu Ramalingaiah (licence: GODL-India)",
-  "Murali Mohan (licence: GODL-India)",
-  "Sarath Babu (licence: GODL-India)"
+  "Naresh"
  ]
 }
