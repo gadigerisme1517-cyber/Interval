@@ -1,10 +1,10 @@
 name: Update film database
-# Builds films.json (every Telugu film on Wikipedia, 1931 to next year).
-# Runs on every push to film-db, every Monday, and on demand from the Actions tab.
+# 1) downloads every Telugu film list page from Wikipedia into raw/ (slow, with retries)
+# 2) builds films.json from them
 on:
   push:
     branches: [film-db]
-    paths: ['scripts/build-films.mjs', '.github/workflows/films.yml']
+    paths: ['scripts/**', '.github/workflows/films.yml']
   schedule:
     - cron: '17 20 * * 0'
   workflow_dispatch:
@@ -18,12 +18,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node scripts/build-films.mjs 2>&1 | tee build-log.txt
-      - name: Commit database and log
+      - run: node scripts/fetch-raw.mjs 2>&1 | tee fetch-log.txt
+      - run: node scripts/build-films.mjs --from-raw 2>&1 | tee build-log.txt
+      - name: Commit
         if: always()
         run: |
+          tar czf raw.tar.gz raw
           git config user.name "interval-bot"
           git config user.email "interval-bot@users.noreply.github.com"
-          git add -f films.json build-log.txt 2>/dev/null || true
+          git add -f films.json build-log.txt fetch-log.txt raw.tar.gz 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Update film database"
           git push

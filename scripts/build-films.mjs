@@ -21,7 +21,7 @@ async function page(title) {
       const res = await fetch(url, { headers: { 'User-Agent': UA } });
       if (res.status === 429) { await sleep(3000 * (attempt + 1)); continue; }
       const j = await res.json();
-      if (j.error) return null;           // page does not exist
+      if (j.error) { if (j.error.code === 'missingtitle') return null; await sleep(4000 * (attempt + 1)); continue; }
       return j.parse.text;
     } catch (e) { await sleep(1500); }
   }
@@ -114,30 +114,37 @@ function parse(html, pageYear) {
 export { parse, grid, text };
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
 async function main() {
-const all = []; const doneDecade = new Set(); let pages = 0;
-for (let y = FIRST; y <= LAST; y++) {
-  let html = await page(`List of Telugu films of ${y}`); let fromDecade = false;
-  if (!html) {
-    const dec = Math.floor(y / 10) * 10;
-    if (doneDecade.has(dec)) continue;
-    doneDecade.add(dec); fromDecade = true;
-    html = await page(`List of Telugu films of the ${dec}s`);
-    if (!html) { console.log(`${y}: no page`); continue; }
+  const all = []; let pages = 0;
+  if (process.argv.includes('--from-raw')) {
+    const { readdirSync, readFileSync } = await import('node:fs');
+    const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'raw');
+    for (const f of readdirSync(dir).filter(f => f.endsWith('.html')).sort()) {
+      const html = readFileSync(join(dir, f), 'utf8');
+      const ym = f.match(/of_(\d{4})\.html$/);
+      const got = parse(html, ym ? +ym[1] : null);
+      pages++; all.push(...got.map(x => ({ ...x, src: ym ? 'year' : 'decade' })));
+      console.log(`${f}: ${got.length} films`);
+    }
+  } else {
+    for (let y = FIRST; y <= LAST; y++) {
+      const html = await page(`List of Telugu films of ${y}`);
+      if (html) { pages++; const got = parse(html, y); all.push(...got.map(x => ({ ...x, src: 'year' }))); console.log(`${y}: ${got.length} films`); }
+      await sleep(1200);
+    }
+    for (let d = 1930; d <= 2020; d += 10) {
+      const html = await page(`List of Telugu films of the ${d}s`);
+      if (html) { pages++; const got = parse(html, null); all.push(...got.map(x => ({ ...x, src: 'decade' }))); console.log(`${d}s: ${got.length} films`); }
+      await sleep(1200);
+    }
   }
-  pages++;
-  const got = parse(html, fromDecade ? null : y);
-  all.push(...got);
-  console.log(`${fromDecade ? 'decade ' + Math.floor(y / 10) * 10 + 's' : y}: ${got.length} films`);
-  await sleep(250);
-}
-
-// de-duplicate on title + year, keep the record with the most cast
-const key = f => f.t.toLowerCase().replace(/[^a-z0-9]/g, '') + ':' + f.y;
-const map = new Map();
-for (const f of all) { const k = key(f); const o = map.get(k); if (!o || f.c.length > o.c.length) map.set(k, f); }
-const films = [...map.values()].sort((a, b) => a.y - b.y || a.t.localeCompare(b.t));
-
-writeFileSync(OUT, JSON.stringify({ source: 'Wikipedia, CC BY-SA 4.0', built: new Date().toISOString(), count: films.length, films }));
-console.log(`\nDone: ${films.length} films from ${pages} pages -> ${OUT}`);
-if (films.length < 1000) console.error("WARNING: fewer than 1000 films. Check the log above.");
+  // de-duplicate on title + year; prefer year pages, then the record with the most cast
+  const key = f => f.t.toLowerCase().replace(/[^a-z0-9]/g, '') + ':' + f.y;
+  const score = f => (f.src === 'year' ? 100 : 0) + f.c.length + (f.d.length ? 5 : 0);
+  const map = new Map();
+  for (const f of all) { const k = key(f); const o = map.get(k); if (!o || score(f) > score(o)) map.set(k, f); }
+  const films = [...map.values()].map(({ src, ...f }) => f).sort((a, b) => a.y - b.y || a.t.localeCompare(b.t));
+  const byDecade = {}; films.forEach(f => { const d = Math.floor(f.y / 10) * 10; byDecade[d] = (byDecade[d] || 0) + 1; });
+  writeFileSync(OUT, JSON.stringify({ source: 'Wikipedia, CC BY-SA 4.0', built: new Date().toISOString(), count: films.length, films }));
+  console.log(`\nDone: ${films.length} films from ${pages} pages -> ${OUT}`);
+  console.log('By decade:', JSON.stringify(byDecade));
 }
