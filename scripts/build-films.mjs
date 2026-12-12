@@ -79,6 +79,8 @@ function grid(tableHtml) {
 }
 
 const has = (s, ...w) => w.some(x => s.includes(x));
+// Spelling-proof key: "Chatrapathi" = "Chhatrapati", "Baahubali 2: The Conclusion" = "Baahubali: The Conclusion".
+const skel = t => t.toLowerCase().replace(/\(.*?\)/g, '').replace(/\bthe\b|\bpart\b|[0-9]/g, '').replace(/[^a-z]/g, '').replace(/h/g, '').replace(/(.)\1+/g, '$1');
 const splitNames = s => s.split(/\n|,|;|\band\b/).map(x => x.replace(/\(.*?\)/g, '').trim()).filter(x => x && x.length > 1 && !/^(n\/a|tba|tbd|-)$/i.test(x));
 const yearIn = s => { const m = String(s).match(/\b(19[3-9]\d|20[0-4]\d)\b/); return m ? +m[1] : null; };
 
@@ -144,7 +146,7 @@ async function main() {
     const { readdirSync, readFileSync } = await import('node:fs');
     const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'raw');
     const wd = readdirSync(dir).filter(f => /^wikidata-\d+\.json$/.test(f)).flatMap(f => JSON.parse(readFileSync(join(dir, f), 'utf8')));
-    const base = t => t.toLowerCase().replace(/\(.*?\)/g, '').split(':')[0].replace(/[^a-z0-9]/g, '');
+    const base = skel;
     const have = new Map(); all.forEach(f => { for (const dy of [-1, 0, 1]) { const k = base(f.t) + ':' + (f.y + dy); if (!have.has(k)) have.set(k, f); } });
     let added = 0, filled = 0;
     for (const w of wd) {
@@ -157,7 +159,7 @@ async function main() {
     console.log(`Wikidata: ${wd.length} films read, ${added} added, ${filled} gaps filled`);
   }
   // de-duplicate on title + year; prefer year pages, then the record with the most cast
-  const key = f => f.t.toLowerCase().replace(/[^a-z0-9]/g, '') + ':' + f.y;
+  const key = f => skel(f.t) + ':' + f.y;
   const score = f => (f.src === 'year' ? 100 : 0) + f.c.length + (f.d.length ? 5 : 0);
   const map = new Map();
   for (const f of all) { const k = key(f); const o = map.get(k); if (!o || score(f) > score(o)) map.set(k, f); }
