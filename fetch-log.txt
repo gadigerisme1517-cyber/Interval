@@ -68,7 +68,7 @@ List of Telugu films of 1996: 147246 bytes
 List of Telugu films of 1997: 136029 bytes
 List of Telugu films of 1998: 164059 bytes
 List of Telugu films of 1999: 162201 bytes
-List of Telugu films of 2000: 174361 bytes
+List of Telugu films of 2000: 174371 bytes
 List of Telugu films of 2001: 167738 bytes
 List of Telugu films of 2002: 170803 bytes
 List of Telugu films of 2003: 212323 bytes
@@ -78,10 +78,10 @@ List of Telugu films of 2006: 175189 bytes
 List of Telugu films of 2007: 148020 bytes
 List of Telugu films of 2008: 162809 bytes
 List of Telugu films of 2009: 161188 bytes
-List of Telugu films of 2010: 247203 bytes
+List of Telugu films of 2010: 247210 bytes
 List of Telugu films of 2011: 259275 bytes
 List of Telugu films of 2012: 295564 bytes
-List of Telugu films of 2013: 302932 bytes
+List of Telugu films of 2013: 302935 bytes
 List of Telugu films of 2014: 324000 bytes
 List of Telugu films of 2015: 272374 bytes
 List of Telugu films of 2016: 253073 bytes
@@ -91,11 +91,11 @@ List of Telugu films of 2019: 393606 bytes
 List of Telugu films of 2020: 284159 bytes
 List of Telugu films of 2021: 410537 bytes
 List of Telugu films of 2022: 433303 bytes
-List of Telugu films of 2023: 480330 bytes
-List of Telugu films of 2024: 648803 bytes
+List of Telugu films of 2023: 480327 bytes
+List of Telugu films of 2024: 648815 bytes
 List of Telugu films of 2025: 543106 bytes
-List of Telugu films of 2026: 520569 bytes
-List of Telugu films of 2027: 140048 bytes
+List of Telugu films of 2026: 520572 bytes
+List of Telugu films of 2027: 140049 bytes
 wikidata 1930s: 88 films
 wikidata 1940s: 91 films
 wikidata 1950s: 249 films
