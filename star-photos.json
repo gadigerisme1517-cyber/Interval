@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T10:04:19.786Z",
+ "built": "2026-12-12T10:06:14.762Z",
  "source": "Wikimedia Commons via Wikipedia, free licences only",
  "photos": {
   "N. T. Rama Rao": {
@@ -16,12 +16,26 @@
    "author": "Unknown authorUnknown author",
    "license": "Public domain"
   },
+  "Krishna": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Krishna1964.jpg/500px-Krishna1964.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Krishna_(Telugu_actor)",
+   "file": "https://commons.wikimedia.org/wiki/File:Krishna1964.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
   "Krishnam Raju": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Uppalapati_Krishnam_Raju.jpg/500px-Uppalapati_Krishnam_Raju.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://en.wikipedia.org/wiki/Krishnam_Raju",
    "file": "https://commons.wikimedia.org/wiki/File:Uppalapati_Krishnam_Raju.jpg",
    "author": "WP MANIKHANTA",
    "license": "CC BY-SA 3.0"
+  },
+  "Chiranjeevi": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Chiranjeevi_at_ANR_Awards_2024_%28cropped%29.jpg/500px-Chiranjeevi_at_ANR_Awards_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Chiranjeevi",
+   "file": "https://commons.wikimedia.org/wiki/File:Chiranjeevi_at_ANR_Awards_2024_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
   },
   "Nagarjuna": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Nagarjuna_Akkineni_at_ANR_Awards.jpg/500px-Nagarjuna_Akkineni_at_ANR_Awards.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -36,6 +50,13 @@
    "file": "https://commons.wikimedia.org/wiki/File:Venkatesh_Daggubati_at_ANR_Awards.jpg",
    "author": "Bollywood Hungama",
    "license": "CC BY 3.0"
+  },
+  "Mohan Babu": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mohan_Babu_Manchu.jpg/500px-Mohan_Babu_Manchu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Mohan_Babu",
+   "file": "https://commons.wikimedia.org/wiki/File:Mohan_Babu_Manchu.jpg",
+   "author": "Ravikrishnam",
+   "license": "CC BY-SA 4.0"
   },
   "Jagapathi Babu": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Jagapathi_Babu_at_62nd_Filmfare_awards_south.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -58,6 +79,13 @@
    "author": "People Media Factory",
    "license": "CC BY 3.0"
   },
+  "Mahesh Babu": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Mahesh_Babu_in_Spyder_%28cropped%29.jpg/500px-Mahesh_Babu_in_Spyder_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Mahesh_Babu",
+   "file": "https://commons.wikimedia.org/wiki/File:Mahesh_Babu_in_Spyder_(cropped).jpg",
+   "author": "http://www.princemahesh.com/ http://www.princemahesh.com/new/wp-content/gallery/spyder-stills/mahesh-babu-spyder-stills-",
+   "license": "CC BY-SA 4.0"
+  },
   "NTR Jr": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/NTR_Jr._%282026%29.jpg/500px-NTR_Jr._%282026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://en.wikipedia.org/wiki/N._T._Rama_Rao_Jr.",
@@ -72,6 +100,13 @@
    "author": "Bollywood Hungama",
    "license": "CC BY 3.0"
   },
+  "Allu Arjun": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/AA_New_%28cropped%29.jpg/500px-AA_New_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Allu_Arjun",
+   "file": "https://commons.wikimedia.org/wiki/File:AA_New_(cropped).jpg",
+   "author": "Itsmerath",
+   "license": "CC BY-SA 4.0"
+  },
   "Ram Charan": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ram_Charan_at_Game_Changer_trailer_launch.jpg/500px-Ram_Charan_at_Game_Changer_trailer_launch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://en.wikipedia.org/wiki/Ram_Charan",
@@ -84,6 +119,13 @@
    "page": "https://en.wikipedia.org/wiki/Nani_(actor)",
    "file": "https://commons.wikimedia.org/wiki/File:Nani_at_an_interview_for_film_companion_(cropped).png",
    "author": "Film Companion South",
+   "license": "CC BY 3.0"
+  },
+  "Vijay Deverakonda": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Vijay_Devarakonda_snapped_during_Liger_promotions.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Vijay_Deverakonda",
+   "file": "https://commons.wikimedia.org/wiki/File:Vijay_Devarakonda_snapped_during_Liger_promotions.jpg",
+   "author": "Bollywood Hungama",
    "license": "CC BY 3.0"
   },
   "Ram Pothineni": {
@@ -107,6 +149,13 @@
    "author": "Fata Fut News",
    "license": "CC BY 3.0"
   },
+  "Sharwanand": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Sharwanand_Myneni.jpg/500px-Sharwanand_Myneni.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Sharwanand",
+   "file": "https://commons.wikimedia.org/wiki/File:Sharwanand_Myneni.jpg",
+   "author": "Saibaba2012",
+   "license": "CC BY-SA 3.0"
+  },
   "Naga Chaitanya": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Naga_Chaitanya_%28cropped%29.jpg/500px-Naga_Chaitanya_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://en.wikipedia.org/wiki/Naga_Chaitanya",
@@ -120,6 +169,13 @@
    "file": "https://commons.wikimedia.org/wiki/File:Sai_6.jpg",
    "author": "Eelelectric25",
    "license": "CC BY-SA 4.0"
+  },
+  "Varun Tej": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Varun_Tej_snapped_promoting_Operation-Valentine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Varun_Tej",
+   "file": "https://commons.wikimedia.org/wiki/File:Varun_Tej_snapped_promoting_Operation-Valentine.jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
   },
   "Kalyan Ram": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kalyan_Ram.png/500px-Kalyan_Ram.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -135,106 +191,457 @@
    "author": "SkyVideos Telugu",
    "license": "CC BY 3.0"
   },
+  "Sudheer Babu": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Sudheer_Babu_at_Saina_Nehwal%27s_wedding_reception_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Sudheer_Babu",
+   "file": "https://commons.wikimedia.org/wiki/File:Sudheer_Babu_at_Saina_Nehwal%27s_wedding_reception_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
   "Rana Daggubati": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rana_Daggubati_by_Gage_Skidmore.jpg/500px-Rana_Daggubati_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://en.wikipedia.org/wiki/Rana_Daggubati",
    "file": "https://commons.wikimedia.org/wiki/File:Rana_Daggubati_by_Gage_Skidmore.jpg",
    "author": "Gage Skidmore",
    "license": "CC BY-SA 3.0"
+  },
+  "Vishwak Sen": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Vishwak_Sen_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Vishwak_Sen",
+   "file": "https://commons.wikimedia.org/wiki/File:Vishwak_Sen_(cropped)_(cropped).jpg",
+   "author": "Arif Minhaz",
+   "license": "CC BY-SA 4.0"
+  },
+  "Jamuna": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Jamuna_Telugu_Actress.jpg/500px-Jamuna_Telugu_Actress.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Jamuna_(actress)",
+   "file": "https://commons.wikimedia.org/wiki/File:Jamuna_Telugu_Actress.jpg",
+   "author": "Batthini Vinay Kumar Goud",
+   "license": "CC BY-SA 4.0"
+  },
+  "Anjali Devi": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Anjali_Devi_in_Mangaiyarkarasi_1949.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Anjali_Devi",
+   "file": "https://commons.wikimedia.org/wiki/File:Anjali_Devi_in_Mangaiyarkarasi_1949.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "Vanisri": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Vanisri.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Vanisri",
+   "file": "https://commons.wikimedia.org/wiki/File:Vanisri.jpg",
+   "author": "Freeze12",
+   "license": "CC BY-SA 4.0"
+  },
+  "Jayasudha": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Jaya_Sudha.png/500px-Jaya_Sudha.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Jayasudha",
+   "file": "https://commons.wikimedia.org/wiki/File:Jaya_Sudha.png",
+   "author": "Mango News",
+   "license": "CC BY 4.0"
+  },
+  "Jaya Prada": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Jaya_Prada_graces_Perfect_Pati_TV_serial_launch_%2803%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Jaya_Prada",
+   "file": "https://commons.wikimedia.org/wiki/File:Jaya_Prada_graces_Perfect_Pati_TV_serial_launch_(03).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Sridevi": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sridevi.jpg/500px-Sridevi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Sridevi",
+   "file": "https://commons.wikimedia.org/wiki/File:Sridevi.jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Vijayashanti": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Vijaysahanti2025_%28cropped%29.jpg/500px-Vijaysahanti2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Vijaya_Shanthi",
+   "file": "https://commons.wikimedia.org/wiki/File:Vijaysahanti2025_(cropped).jpg",
+   "author": "Bathula Ganesh Goud",
+   "license": "CC0"
+  },
+  "Radha": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Radha_and_Tulasi_at_60th_South_Filmfare_Awards_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Radha_(actress)",
+   "file": "https://commons.wikimedia.org/wiki/File:Radha_and_Tulasi_at_60th_South_Filmfare_Awards_2013_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Bhanupriya": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/BhanuPriyaPortrait.jpg/500px-BhanuPriyaPortrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Bhanupriya",
+   "file": "https://commons.wikimedia.org/wiki/File:BhanuPriyaPortrait.jpg",
+   "author": "Gpottepalem",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ramya Krishnan": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ramya_Krishnan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Ramya_Krishnan",
+   "file": "https://commons.wikimedia.org/wiki/File:Ramya_Krishnan.jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Roja": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Actress_Roja.jpg/500px-Actress_Roja.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Roja_Selvamani",
+   "file": "https://commons.wikimedia.org/wiki/File:Actress_Roja.jpg",
+   "author": "Sakshi TV",
+   "license": "CC BY 3.0"
+  },
+  "Meena": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Meena_at_Viscosity_Dance_Academy_Launch_2%28cropped%29.jpg/500px-Meena_at_Viscosity_Dance_Academy_Launch_2%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Meena_(actress)",
+   "file": "https://commons.wikimedia.org/wiki/File:Meena_at_Viscosity_Dance_Academy_Launch_2(cropped).jpg",
+   "author": "Silverscreen Media Inc. (https://silverscreen.in)",
+   "license": "CC BY-SA 3.0"
+  },
+  "Simran": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Simran_in_2023_%28cropped%29.jpg/500px-Simran_in_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Simran_(actress)",
+   "file": "https://commons.wikimedia.org/wiki/File:Simran_in_2023_(cropped).jpg",
+   "author": "Earthyan",
+   "license": "CC BY-SA 4.0"
+  },
+  "Bhumika Chawla": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bhumika_Chawla_at_the_red_carpet_of_69th_Filmfare_Awards_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Bhumika_Chawla",
+   "file": "https://commons.wikimedia.org/wiki/File:Bhumika_Chawla_at_the_red_carpet_of_69th_Filmfare_Awards_2024_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Trisha": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Trisha_Krishnan_at_PS1_pre_release_event_%283%29_%28cropped%29.jpg/500px-Trisha_Krishnan_at_PS1_pre_release_event_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Trisha_Krishnan",
+   "file": "https://commons.wikimedia.org/wiki/File:Trisha_Krishnan_at_PS1_pre_release_event_(3)_(cropped).jpg",
+   "author": "Verghese TK",
+   "license": "CC BY-SA 4.0"
+  },
+  "Shriya Saran": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Shriya_Saran_at_walk_the_ramp_for_Lakshmi_Manchu%E2%80%99s_Teach_for_Change_9th_Annual_Fundraiser_Fashion_Show_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Shriya_Saran",
+   "file": "https://commons.wikimedia.org/wiki/File:Shriya_Saran_at_walk_the_ramp_for_Lakshmi_Manchu%E2%80%99s_Teach_for_Change_9th_Annual_Fundraiser_Fashion_Show_2_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Genelia": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Genelia_at_HDIL_India_Couture_Week.jpg/500px-Genelia_at_HDIL_India_Couture_Week.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Genelia_D'Souza",
+   "file": "https://commons.wikimedia.org/wiki/File:Genelia_at_HDIL_India_Couture_Week.jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Ileana": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Ileana_D%27Cruz_grace_the_trailer_launch_of_Raid_%2816%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Ileana_D'Cruz",
+   "file": "https://commons.wikimedia.org/wiki/File:Ileana_D%27Cruz_grace_the_trailer_launch_of_Raid_(16).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Anushka Shetty": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Anushka_Shetty_first_look_Baahubali_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Anushka_Shetty",
+   "file": "https://commons.wikimedia.org/wiki/File:Anushka_Shetty_first_look_Baahubali_2_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Kajal Aggarwal": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kajal_Aggarwal_at_Bhagavanth_Kesari_Trailer_Launch_%281%29.jpg/500px-Kajal_Aggarwal_at_Bhagavanth_Kesari_Trailer_Launch_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Kajal_Aggarwal",
+   "file": "https://commons.wikimedia.org/wiki/File:Kajal_Aggarwal_at_Bhagavanth_Kesari_Trailer_Launch_(1).jpg",
+   "author": "Verghese TK",
+   "license": "CC BY-SA 4.0"
+  },
+  "Tamannaah": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tamannaah_Bhatia_at_a_song_launch_from_the_film_Vedaa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Tamannaah_Bhatia",
+   "file": "https://commons.wikimedia.org/wiki/File:Tamannaah_Bhatia_at_a_song_launch_from_the_film_Vedaa_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Samantha": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Samantha_at_Kushi_Musical_concert_%282%29_%28cropped%29.jpg/500px-Samantha_at_Kushi_Musical_concert_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Samantha_Ruth_Prabhu",
+   "file": "https://commons.wikimedia.org/wiki/File:Samantha_at_Kushi_Musical_concert_(2)_(cropped).jpg",
+   "author": "Verghese TK",
+   "license": "CC BY-SA 4.0"
+  },
+  "Shruti Haasan": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Shruti_Haasan_at_the_special_screening_of_the_short_film_Devi_%2832%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Shruti_Haasan",
+   "file": "https://commons.wikimedia.org/wiki/File:Shruti_Haasan_at_the_special_screening_of_the_short_film_Devi_(32).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Nithya Menen": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nithya_Menen_2023_Alt.jpg/500px-Nithya_Menen_2023_Alt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Nithya_Menen",
+   "file": "https://commons.wikimedia.org/wiki/File:Nithya_Menen_2023_Alt.jpg",
+   "author": "Mydreamsparrow",
+   "license": "CC BY-SA 4.0"
+  },
+  "Rakul Preet Singh": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Rakul_Preet_Singh_grace_the_Lokmat_Most_Stylish_Awards_2023_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Rakul_Preet_Singh",
+   "file": "https://commons.wikimedia.org/wiki/File:Rakul_Preet_Singh_grace_the_Lokmat_Most_Stylish_Awards_2023_(2)_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Pooja Hegde": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Retro_audio_launch_-_Pooja_Hegde.jpg/500px-Retro_audio_launch_-_Pooja_Hegde.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Pooja_Hegde",
+   "file": "https://commons.wikimedia.org/wiki/File:Retro_audio_launch_-_Pooja_Hegde.jpg",
+   "author": "Shiva CK",
+   "license": "CC BY-SA 4.0"
+  },
+  "Rashmika Mandanna": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rashmika-Mandanna_at_the_music_launch_of_Chhaava_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Rashmika_Mandanna",
+   "file": "https://commons.wikimedia.org/wiki/File:Rashmika-Mandanna_at_the_music_launch_of_Chhaava_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Keerthy Suresh": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Keerthy_Suresh_at_Bhola_Shankar_pre_release_event_%28cropped%29.jpg/500px-Keerthy_Suresh_at_Bhola_Shankar_pre_release_event_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Keerthy_Suresh",
+   "file": "https://commons.wikimedia.org/wiki/File:Keerthy_Suresh_at_Bhola_Shankar_pre_release_event_(cropped).jpg",
+   "author": "Verghese TK",
+   "license": "CC BY-SA 4.0"
+  },
+  "Sai Pallavi": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Sai_Pallavi_at_Ramayana_special_event_in_Sept2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Sai_Pallavi",
+   "file": "https://commons.wikimedia.org/wiki/File:Sai_Pallavi_at_Ramayana_special_event_in_Sept2026_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Sreeleela": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sreeleela_in_2026.png/500px-Sreeleela_in_2026.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Sreeleela",
+   "file": "https://commons.wikimedia.org/wiki/File:Sreeleela_in_2026.png",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Mrunal Thakur": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mrunal_Thakur_snapped_at_the_grand_celebration_of_Maddock_Films%E2%80%99_remarkable_journey_in_cinema_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Mrunal_Thakur",
+   "file": "https://commons.wikimedia.org/wiki/File:Mrunal_Thakur_snapped_at_the_grand_celebration_of_Maddock_Films%E2%80%99_remarkable_journey_in_cinema_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Brahmanandam": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Brahmanandam_at_ANR_Awards.png/500px-Brahmanandam_at_ANR_Awards.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Brahmanandam",
+   "file": "https://commons.wikimedia.org/wiki/File:Brahmanandam_at_ANR_Awards.png",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Prakash Raj": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Prakash_Raj_at_KLF_18_kozhikode_%28cropped%29.jpg/500px-Prakash_Raj_at_KLF_18_kozhikode_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Prakash_Raj",
+   "file": "https://commons.wikimedia.org/wiki/File:Prakash_Raj_at_KLF_18_kozhikode_(cropped).jpg",
+   "author": "Sreejithkoiloth",
+   "license": "CC BY-SA 4.0"
+  },
+  "Kota Srinivasa Rao": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Kota_Srinivasa_Rao_2016.JPG/500px-Kota_Srinivasa_Rao_2016.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Kota_Srinivasa_Rao",
+   "file": "https://commons.wikimedia.org/wiki/File:Kota_Srinivasa_Rao_2016.JPG",
+   "author": "Rishabh Tatiraju",
+   "license": "CC BY-SA 4.0"
+  },
+  "Rao Ramesh": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rao_Ramesh_at_Mukunda_success_meet.jpg/500px-Rao_Ramesh_at_Mukunda_success_meet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Rao_Ramesh",
+   "file": "https://commons.wikimedia.org/wiki/File:Rao_Ramesh_at_Mukunda_success_meet.jpg",
+   "author": "Telugu Full Screen",
+   "license": "CC BY 3.0"
+  },
+  "Ali": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ali_Telugu_actor.jpg/500px-Ali_Telugu_actor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Ali_(actor)",
+   "file": "https://commons.wikimedia.org/wiki/File:Ali_Telugu_actor.jpg",
+   "author": "ETV Telugu India",
+   "license": "CC BY 3.0"
+  },
+  "Sunil": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sunil_Telugu_Film_Actor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Sunil_(actor)",
+   "file": "https://commons.wikimedia.org/wiki/File:Sunil_Telugu_Film_Actor.jpg",
+   "author": "Samratgi",
+   "license": "CC BY-SA 3.0"
+  },
+  "Posani Krishna Murali": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Posani_Krishna_Murali.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Posani_Krishna_Murali",
+   "file": "https://commons.wikimedia.org/wiki/File:Posani_Krishna_Murali.jpg",
+   "author": "Durgapradeep",
+   "license": "CC BY-SA 3.0"
+  },
+  "Tanikella Bharani": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tanikella_Bharani.jpg/500px-Tanikella_Bharani.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Tanikella_Bharani",
+   "file": "https://commons.wikimedia.org/wiki/File:Tanikella_Bharani.jpg",
+   "author": "Batthini Vinay Kumar Goud",
+   "license": "CC BY-SA 4.0"
+  },
+  "Rajendra Prasad": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Rajendra_Prasad.png/500px-Rajendra_Prasad.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Rajendra_Prasad_(actor)",
+   "file": "https://commons.wikimedia.org/wiki/File:Rajendra_Prasad.png",
+   "author": "https://www.youtube.com/channel/UCnq8_H00sbQH6NoGJ-8ftJQ",
+   "license": "CC BY 3.0"
+  },
+  "Kaikala Satyanarayana": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kaikala_Satyanarayana_%28cropped_from_File-_Suddala_Ashokteja_08%29.jpg/500px-Kaikala_Satyanarayana_%28cropped_from_File-_Suddala_Ashokteja_08%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Kaikala_Satyanarayana",
+   "file": "https://commons.wikimedia.org/wiki/File:Kaikala_Satyanarayana_(cropped_from_File-_Suddala_Ashokteja_08).jpg",
+   "author": "Pranayraj1985",
+   "license": "CC BY-SA 4.0"
+  },
+  "Chandra Mohan": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Chandra-mohan-stills-tollywoodtv_%285%29.jpg/500px-Chandra-mohan-stills-tollywoodtv_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Chandra_Mohan_(Telugu_actor)",
+   "file": "https://commons.wikimedia.org/wiki/File:Chandra-mohan-stills-tollywoodtv_(5).jpg",
+   "author": "Epraphul",
+   "license": "CC BY-SA 4.0"
+  },
+  "Vennela Kishore": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Vennela_Kishore.jpg/500px-Vennela_Kishore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Vennela_Kishore",
+   "file": "https://commons.wikimedia.org/wiki/File:Vennela_Kishore.jpg",
+   "author": "Francesc Fort",
+   "license": "CC BY-SA 3.0"
+  },
+  "Raghu Babu": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Raghu_Babu.png/500px-Raghu_Babu.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Raghu_Babu",
+   "file": "https://commons.wikimedia.org/wiki/File:Raghu_Babu.png",
+   "author": "https://www.youtube.com/c/AmmaNews1",
+   "license": "CC BY 3.0"
+  },
+  "Ashish Vidyarthi": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Aashish_Vidyarthi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Ashish_Vidyarthi",
+   "file": "https://commons.wikimedia.org/wiki/File:Aashish_Vidyarthi.jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Sayaji Shinde": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sayaji_Shinde.jpg/500px-Sayaji_Shinde.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Sayaji_Shinde",
+   "file": "https://commons.wikimedia.org/wiki/File:Sayaji_Shinde.jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "Nassar": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nassar_at_Oru_Kadhai_Sollattumaa_Audio_Launch_%28cropped%29.jpg/500px-Nassar_at_Oru_Kadhai_Sollattumaa_Audio_Launch_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Nassar_(actor)",
+   "file": "https://commons.wikimedia.org/wiki/File:Nassar_at_Oru_Kadhai_Sollattumaa_Audio_Launch_(cropped).jpg",
+   "author": "Sriram Narasimhan Silverscreen Media Inc. (https://silverscreen.in)",
+   "license": "CC BY-SA 3.0"
+  },
+  "Gollapudi Maruti Rao": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gollapudi_Maruthi_Rao%2C_December_2007.jpg/500px-Gollapudi_Maruthi_Rao%2C_December_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Gollapudi_Maruti_Rao",
+   "file": "https://commons.wikimedia.org/wiki/File:Gollapudi_Maruthi_Rao,_December_2007.jpg",
+   "author": "Vinayaka94 (talk)",
+   "license": "Public domain"
+  },
+  "Suthivelu": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lokanadham_nandikeswarao_with_Sutti_velu_and_sutti_veerabhadra_rao.jpg/500px-Lokanadham_nandikeswarao_with_Sutti_velu_and_sutti_veerabhadra_rao.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Suthi_Velu",
+   "file": "https://commons.wikimedia.org/wiki/File:Lokanadham_nandikeswarao_with_Sutti_velu_and_sutti_veerabhadra_rao.jpg",
+   "author": "K.Venkataramana",
+   "license": "CC BY-SA 4.0"
+  },
+  "Annapurna": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AA%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%A3%2C_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%B8%E0%B0%BF%E0%B0%A8%E0%B0%BF%E0%B0%AE%E0%B0%BE_%E0%B0%A8%E0%B0%9F%E0%B0%BF.jpg/500px-%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AA%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%A3%2C_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%B8%E0%B0%BF%E0%B0%A8%E0%B0%BF%E0%B0%AE%E0%B0%BE_%E0%B0%A8%E0%B0%9F%E0%B0%BF.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Annapurna_(actress)",
+   "file": "https://commons.wikimedia.org/wiki/File:%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AA%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%A3,_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%B8%E0%B0%BF%E0%B0%A8%E0%B0%BF%E0%B0%AE%E0%B0%BE_%E0%B0%A8%E0%B0%9F%E0%B0%BF.jpg",
+   "author": "యర్రా రామారావు",
+   "license": "CC BY-SA 4.0"
+  },
+  "Rama Prabha": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rama_Prabha.jpg/500px-Rama_Prabha.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Rama_Prabha",
+   "file": "https://commons.wikimedia.org/wiki/File:Rama_Prabha.jpg",
+   "author": "Volga Video",
+   "license": "CC BY 3.0"
+  },
+  "Suryakantham": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Suryakantham_in_Chakrapani%281954%29.jpg/500px-Suryakantham_in_Chakrapani%281954%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Suryakantham_(actress)",
+   "file": "https://commons.wikimedia.org/wiki/File:Suryakantham_in_Chakrapani(1954).jpg",
+   "author": "RajveerSingha1950",
+   "license": "Public domain"
+  },
+  "Nagendra Babu": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Kanche-Movie-Audio-Launch-15.jpg/500px-Kanche-Movie-Audio-Launch-15.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Nagendra_Babu",
+   "file": "https://commons.wikimedia.org/wiki/File:Kanche-Movie-Audio-Launch-15.jpg",
+   "author": "Yuvrajender",
+   "license": "CC BY-SA 4.0"
+  },
+  "Brahmaji": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Brahmaji_Indian_actor.jpg/500px-Brahmaji_Indian_actor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Brahmaji",
+   "file": "https://commons.wikimedia.org/wiki/File:Brahmaji_Indian_actor.jpg",
+   "author": "Krishnam Bhaje",
+   "license": "CC BY 4.0"
+  },
+  "Srinivasa Reddy": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ysrinusmile.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Srinivasa_Reddy",
+   "file": "https://commons.wikimedia.org/wiki/File:Ysrinusmile.jpg",
+   "author": "Sramwiki",
+   "license": "CC BY-SA 3.0"
+  },
+  "Priyadarshi": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Priyadarshi.jpg/500px-Priyadarshi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Priyadarshi_Pulikonda",
+   "file": "https://commons.wikimedia.org/wiki/File:Priyadarshi.jpg",
+   "author": "Batthini Vinay Kumar Goud",
+   "license": "CC BY-SA 4.0"
+  },
+  "Pavitra Lokesh": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pavitra_Lokesh_%282023%29_03.jpg/500px-Pavitra_Lokesh_%282023%29_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://en.wikipedia.org/wiki/Pavitra_Lokesh",
+   "file": "https://commons.wikimedia.org/wiki/File:Pavitra_Lokesh_(2023)_03.jpg",
+   "author": "Argus News",
+   "license": "CC BY 3.0"
+  },
+  "Rohini": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rohini_%28actress%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://en.wikipedia.org/wiki/Rohini_(actress)",
+   "file": "https://commons.wikimedia.org/wiki/File:Rohini_(actress).jpg",
+   "author": "PuthuYugam Tv",
+   "license": "CC BY 3.0"
   }
  },
  "missing": [
   "Kanta Rao",
-  "Krishna",
   "Sobhan Babu",
-  "Chiranjeevi",
-  "Balakrishna (licence: GODL-India)",
-  "Mohan Babu",
-  "Rajasekhar",
-  "Mahesh Babu",
-  "Pawan Kalyan (licence: GODL-India)",
-  "Allu Arjun",
-  "Vijay Deverakonda",
-  "Sharwanand",
-  "Varun Tej",
-  "Sudheer Babu",
   "Naveen Polishetty",
-  "Vishwak Sen",
-  "Savitri (time budget)",
-  "Jamuna (time budget)",
-  "Anjali Devi (time budget)",
-  "Krishna Kumari (time budget)",
-  "Vanisri (time budget)",
-  "Sharada (time budget)",
-  "Jayasudha (time budget)",
-  "Jaya Prada (time budget)",
-  "Sridevi (time budget)",
-  "Vijayashanti (time budget)",
-  "Radha (time budget)",
-  "Bhanupriya (time budget)",
-  "Ramya Krishnan (time budget)",
-  "Soundarya (time budget)",
-  "Roja (time budget)",
-  "Meena (time budget)",
-  "Simran (time budget)",
-  "Raasi (time budget)",
-  "Bhumika Chawla (time budget)",
-  "Trisha (time budget)",
-  "Shriya Saran (time budget)",
-  "Genelia (time budget)",
-  "Ileana (time budget)",
-  "Anushka Shetty (time budget)",
-  "Kajal Aggarwal (time budget)",
-  "Tamannaah (time budget)",
-  "Samantha (time budget)",
-  "Shruti Haasan (time budget)",
-  "Nithya Menen (time budget)",
-  "Rakul Preet Singh (time budget)",
-  "Pooja Hegde (time budget)",
-  "Rashmika Mandanna (time budget)",
-  "Keerthy Suresh (time budget)",
-  "Sai Pallavi (time budget)",
-  "Sreeleela (time budget)",
-  "Mrunal Thakur (time budget)",
-  "Brahmanandam (time budget)",
-  "Prakash Raj (time budget)",
-  "Kota Srinivasa Rao (time budget)",
-  "Rao Ramesh (time budget)",
-  "Ali (time budget)",
-  "Sunil (time budget)",
-  "Posani Krishna Murali (time budget)",
-  "Tanikella Bharani (time budget)",
-  "Rajendra Prasad (time budget)",
-  "Kaikala Satyanarayana (time budget)",
-  "Rao Gopal Rao (time budget)",
-  "Allu Ramalingaiah (time budget)",
-  "Murali Mohan (time budget)",
-  "Chandra Mohan (time budget)",
-  "Jaya Prakash Reddy (time budget)",
-  "M. S. Narayana (time budget)",
-  "Venu Madhav (time budget)",
-  "Vennela Kishore (time budget)",
-  "Raghu Babu (time budget)",
-  "Ashish Vidyarthi (time budget)",
-  "Sayaji Shinde (time budget)",
-  "Nassar (time budget)",
-  "Sarath Babu (time budget)",
-  "Gollapudi Maruti Rao (time budget)",
-  "Nutan Prasad (time budget)",
-  "Suthivelu (time budget)",
-  "Annapurna (time budget)",
-  "Rama Prabha (time budget)",
-  "Suryakantham (time budget)",
-  "Prabhakar Reddy (time budget)",
-  "Mohan Babu (time budget)",
-  "Nagendra Babu (time budget)",
-  "Brahmaji (time budget)",
-  "Srinivasa Reddy (time budget)",
-  "Satya (time budget)",
-  "Priyadarshi (time budget)",
-  "Rahul Ramakrishna (time budget)",
-  "Naresh (time budget)",
-  "Pavitra Lokesh (time budget)",
-  "Rohini (time budget)"
+  "Krishna Kumari",
+  "Sharada",
+  "Soundarya",
+  "Raasi",
+  "Rao Gopal Rao",
+  "Jaya Prakash Reddy",
+  "M. S. Narayana",
+  "Venu Madhav",
+  "Nutan Prasad",
+  "Prabhakar Reddy",
+  "Satya",
+  "Rahul Ramakrishna",
+  "Naresh",
+  "Balakrishna (licence: GODL-India)",
+  "Rajasekhar (licence: GODL-India)",
+  "Pawan Kalyan (licence: GODL-India)",
+  "Savitri (licence: GODL-India)",
+  "Allu Ramalingaiah (licence: GODL-India)",
+  "Murali Mohan (licence: GODL-India)",
+  "Sarath Babu (licence: GODL-India)"
  ]
 }

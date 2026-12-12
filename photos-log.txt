@@ -1,152 +1,91 @@
-debug 200 {"batchcomplete":true,"query":{"pages":[{"pageid":222907,"ns":0,"title":"N. T. Rama Rao","pageimage":"N._T._Rama_Rao,_1952.jpg","description":"Indian actor and former Chief Minister of Andhra Pradesh (1923–1996)","descriptionsource":"local"}]}}
-debug 200 {"batchcomplete":true,"query":{"normalized":[{"fromencoded":false,"from":"File:N._T._Rama_Rao,_1952.jpg","to":"File:N. T. Rama Rao, 1952.jpg"}],"pages":[{"ns":6,"title":"File:N. T. Rama Rao, 1952.jpg","missing":true,"known":true,"imagerepository":"shared","imageinfo":[{"thumburl":"https://thumb.wiki
+http 429
 ok N. T. Rama Rao -> N._T._Rama_Rao,_1952.jpg | Public domain
-debug 200 {"batchcomplete":true,"query":{"pages":[{"ns":0,"title":"Akkineni Nageswara Rao (actor)","missing":true}]}}
 ok Akkineni Nageswara Rao -> A.Nageswara_Rao.jpg | Public domain
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
+ok Krishna -> Krishna1964.jpg | Public domain
 ok Krishnam Raju -> Uppalapati_Krishnam_Raju.jpg | CC BY-SA 3.0
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
+ok Chiranjeevi -> Chiranjeevi_at_ANR_Awards_2024_(cropped).jpg | CC BY 3.0
 ok Nagarjuna -> Nagarjuna_Akkineni_at_ANR_Awards.jpg | CC BY 3.0
 ok Venkatesh -> Venkatesh_Daggubati_at_ANR_Awards.jpg | CC BY 3.0
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
+ok Mohan Babu -> Mohan_Babu_Manchu.jpg | CC BY-SA 4.0
 ok Jagapathi Babu -> Jagapathi_Babu_at_62nd_Filmfare_awards_south.jpg | CC BY 3.0
 ok Srikanth -> Meka_Srikanth_CCL.jpg | CC BY 3.0
 ok Ravi Teja -> Ravi_Teja_in_Dhamaka_promotions_2022_(cropped).png | CC BY 3.0
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
+ok Mahesh Babu -> Mahesh_Babu_in_Spyder_(cropped).jpg | CC BY-SA 4.0
 ok NTR Jr -> NTR_Jr._(2026).jpg | CC BY 4.0
 ok Prabhas -> Prabhas_at_Saaho_Pre_release_event_(cropped).jpg | CC BY 3.0
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
+ok Allu Arjun -> AA_New_(cropped).jpg | CC BY-SA 4.0
 ok Ram Charan -> Ram_Charan_at_Game_Changer_trailer_launch.jpg | CC BY 3.0
 ok Nani -> Nani_at_an_interview_for_film_companion_(cropped).png | CC BY 3.0
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
+ok Vijay Deverakonda -> Vijay_Devarakonda_snapped_during_Liger_promotions.jpg | CC BY 3.0
 ok Ram Pothineni -> Ram_Pothineni_(cropped).jpg | CC BY-SA 4.0
 ok Nithiin -> Actor_Nithiin.png | CC BY 3.0
 ok Gopichand -> Gopichand.png | CC BY 3.0
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
+ok Sharwanand -> Sharwanand_Myneni.jpg | CC BY-SA 3.0
 ok Naga Chaitanya -> Naga_Chaitanya_(cropped).jpg | CC BY 4.0
 ok Sai Durgha Tej -> Sai_6.jpg | CC BY-SA 4.0
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
+ok Varun Tej -> Varun_Tej_snapped_promoting_Operation-Valentine.jpg | CC BY 3.0
 ok Kalyan Ram -> Kalyan_Ram.png | CC BY 3.0
 ok Allari Naresh -> Allari_Naresh_at_Ugram_pressmeet.jpg | CC BY 3.0
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
-http 429
+ok Sudheer Babu -> Sudheer_Babu_at_Saina_Nehwal's_wedding_reception_(cropped).jpg | CC BY 3.0
 ok Rana Daggubati -> Rana_Daggubati_by_Gage_Skidmore.jpg | CC BY-SA 3.0
-http 429
-http 429
-http 429
+ok Vishwak Sen -> Vishwak_Sen_(cropped)_(cropped).jpg | CC BY-SA 4.0
+ok Jamuna -> Jamuna_Telugu_Actress.jpg | CC BY-SA 4.0
+ok Anjali Devi -> Anjali_Devi_in_Mangaiyarkarasi_1949.jpg | Public domain
+ok Vanisri -> Vanisri.jpg | CC BY-SA 4.0
+ok Jayasudha -> Jaya_Sudha.png | CC BY 4.0
+ok Jaya Prada -> Jaya_Prada_graces_Perfect_Pati_TV_serial_launch_(03).jpg | CC BY 3.0
+ok Sridevi -> Sridevi.jpg | CC BY 3.0
+ok Vijayashanti -> Vijaysahanti2025_(cropped).jpg | CC0
+ok Radha -> Radha_and_Tulasi_at_60th_South_Filmfare_Awards_2013_(cropped).jpg | CC BY 3.0
+ok Bhanupriya -> BhanuPriyaPortrait.jpg | CC BY-SA 3.0
+ok Ramya Krishnan -> Ramya_Krishnan.jpg | CC BY 3.0
+ok Roja -> Actress_Roja.jpg | CC BY 3.0
+ok Meena -> Meena_at_Viscosity_Dance_Academy_Launch_2(cropped).jpg | CC BY-SA 3.0
+ok Simran -> Simran_in_2023_(cropped).jpg | CC BY-SA 4.0
+ok Bhumika Chawla -> Bhumika_Chawla_at_the_red_carpet_of_69th_Filmfare_Awards_2024_(cropped).jpg | CC BY 3.0
+ok Trisha -> Trisha_Krishnan_at_PS1_pre_release_event_(3)_(cropped).jpg | CC BY-SA 4.0
+ok Shriya Saran -> Shriya_Saran_at_walk_the_ramp_for_Lakshmi_Manchu’s_Teach_for_Change_9th_Annual_Fundraiser_Fashion_Show_2_(cropped).jpg | CC BY 3.0
+ok Genelia -> Genelia_at_HDIL_India_Couture_Week.jpg | CC BY 3.0
+ok Ileana -> Ileana_D'Cruz_grace_the_trailer_launch_of_Raid_(16).jpg | CC BY 3.0
+ok Anushka Shetty -> Anushka_Shetty_first_look_Baahubali_2_(cropped).jpg | CC BY 3.0
+ok Kajal Aggarwal -> Kajal_Aggarwal_at_Bhagavanth_Kesari_Trailer_Launch_(1).jpg | CC BY-SA 4.0
+ok Tamannaah -> Tamannaah_Bhatia_at_a_song_launch_from_the_film_Vedaa_(cropped).jpg | CC BY 3.0
+ok Samantha -> Samantha_at_Kushi_Musical_concert_(2)_(cropped).jpg | CC BY-SA 4.0
+ok Shruti Haasan -> Shruti_Haasan_at_the_special_screening_of_the_short_film_Devi_(32).jpg | CC BY 3.0
+ok Nithya Menen -> Nithya_Menen_2023_Alt.jpg | CC BY-SA 4.0
+ok Rakul Preet Singh -> Rakul_Preet_Singh_grace_the_Lokmat_Most_Stylish_Awards_2023_(2)_(cropped).jpg | CC BY 3.0
+ok Pooja Hegde -> Retro_audio_launch_-_Pooja_Hegde.jpg | CC BY-SA 4.0
+ok Rashmika Mandanna -> Rashmika-Mandanna_at_the_music_launch_of_Chhaava_(cropped).jpg | CC BY 3.0
+ok Keerthy Suresh -> Keerthy_Suresh_at_Bhola_Shankar_pre_release_event_(cropped).jpg | CC BY-SA 4.0
+ok Sai Pallavi -> Sai_Pallavi_at_Ramayana_special_event_in_Sept2026_(cropped).jpg | CC BY 3.0
+ok Sreeleela -> Sreeleela_in_2026.png | CC BY 3.0
+ok Mrunal Thakur -> Mrunal_Thakur_snapped_at_the_grand_celebration_of_Maddock_Films’_remarkable_journey_in_cinema_(cropped).jpg | CC BY 3.0
+ok Brahmanandam -> Brahmanandam_at_ANR_Awards.png | CC BY 3.0
+ok Prakash Raj -> Prakash_Raj_at_KLF_18_kozhikode_(cropped).jpg | CC BY-SA 4.0
+ok Kota Srinivasa Rao -> Kota_Srinivasa_Rao_2016.JPG | CC BY-SA 4.0
+ok Rao Ramesh -> Rao_Ramesh_at_Mukunda_success_meet.jpg | CC BY 3.0
+ok Ali -> Ali_Telugu_actor.jpg | CC BY 3.0
+ok Sunil -> Sunil_Telugu_Film_Actor.jpg | CC BY-SA 3.0
+ok Posani Krishna Murali -> Posani_Krishna_Murali.jpg | CC BY-SA 3.0
+ok Tanikella Bharani -> Tanikella_Bharani.jpg | CC BY-SA 4.0
+ok Rajendra Prasad -> Rajendra_Prasad.png | CC BY 3.0
+ok Kaikala Satyanarayana -> Kaikala_Satyanarayana_(cropped_from_File-_Suddala_Ashokteja_08).jpg | CC BY-SA 4.0
+ok Chandra Mohan -> Chandra-mohan-stills-tollywoodtv_(5).jpg | CC BY-SA 4.0
+ok Vennela Kishore -> Vennela_Kishore.jpg | CC BY-SA 3.0
+ok Raghu Babu -> Raghu_Babu.png | CC BY 3.0
+ok Ashish Vidyarthi -> Aashish_Vidyarthi.jpg | CC BY 3.0
+ok Sayaji Shinde -> Sayaji_Shinde.jpg | CC BY 3.0
+ok Nassar -> Nassar_at_Oru_Kadhai_Sollattumaa_Audio_Launch_(cropped).jpg | CC BY-SA 3.0
+ok Gollapudi Maruti Rao -> Gollapudi_Maruthi_Rao,_December_2007.jpg | Public domain
+ok Suthivelu -> Lokanadham_nandikeswarao_with_Sutti_velu_and_sutti_veerabhadra_rao.jpg | CC BY-SA 4.0
+ok Annapurna -> అన్నపూర్ణ,_తెలుగు_సినిమా_నటి.jpg | CC BY-SA 4.0
+ok Rama Prabha -> Rama_Prabha.jpg | CC BY 3.0
+ok Suryakantham -> Suryakantham_in_Chakrapani(1954).jpg | Public domain
+ok Nagendra Babu -> Kanche-Movie-Audio-Launch-15.jpg | CC BY-SA 4.0
+ok Brahmaji -> Brahmaji_Indian_actor.jpg | CC BY 4.0
+ok Srinivasa Reddy -> Ysrinusmile.jpg | CC BY-SA 3.0
+ok Priyadarshi -> Priyadarshi.jpg | CC BY-SA 4.0
+ok Pavitra Lokesh -> Pavitra_Lokesh_(2023)_03.jpg | CC BY 3.0
+ok Rohini -> Rohini_(actress).jpg | CC BY 3.0
 
-20 photos, 92 missing: Kanta Rao, Krishna, Sobhan Babu, Chiranjeevi, Balakrishna (licence: GODL-India), Mohan Babu, Rajasekhar, Mahesh Babu, Pawan Kalyan (licence: GODL-India), Allu Arjun, Vijay Deverakonda, Sharwanand, Varun Tej, Sudheer Babu, Naveen Polishetty, Vishwak Sen, Savitri (time budget), Jamuna (time budget), Anjali Devi (time budget), Krishna Kumari (time budget), Vanisri (time budget), Sharada (time budget), Jayasudha (time budget), Jaya Prada (time budget), Sridevi (time budget), Vijayashanti (time budget), Radha (time budget), Bhanupriya (time budget), Ramya Krishnan (time budget), Soundarya (time budget), Roja (time budget), Meena (time budget), Simran (time budget), Raasi (time budget), Bhumika Chawla (time budget), Trisha (time budget), Shriya Saran (time budget), Genelia (time budget), Ileana (time budget), Anushka Shetty (time budget), Kajal Aggarwal (time budget), Tamannaah (time budget), Samantha (time budget), Shruti Haasan (time budget), Nithya Menen (time budget), Rakul Preet Singh (time budget), Pooja Hegde (time budget), Rashmika Mandanna (time budget), Keerthy Suresh (time budget), Sai Pallavi (time budget), Sreeleela (time budget), Mrunal Thakur (time budget), Brahmanandam (time budget), Prakash Raj (time budget), Kota Srinivasa Rao (time budget), Rao Ramesh (time budget), Ali (time budget), Sunil (time budget), Posani Krishna Murali (time budget), Tanikella Bharani (time budget), Rajendra Prasad (time budget), Kaikala Satyanarayana (time budget), Rao Gopal Rao (time budget), Allu Ramalingaiah (time budget), Murali Mohan (time budget), Chandra Mohan (time budget), Jaya Prakash Reddy (time budget), M. S. Narayana (time budget), Venu Madhav (time budget), Vennela Kishore (time budget), Raghu Babu (time budget), Ashish Vidyarthi (time budget), Sayaji Shinde (time budget), Nassar (time budget), Sarath Babu (time budget), Gollapudi Maruti Rao (time budget), Nutan Prasad (time budget), Suthivelu (time budget), Annapurna (time budget), Rama Prabha (time budget), Suryakantham (time budget), Prabhakar Reddy (time budget), Mohan Babu (time budget), Nagendra Babu (time budget), Brahmaji (time budget), Srinivasa Reddy (time budget), Satya (time budget), Priyadarshi (time budget), Rahul Ramakrishna (time budget), Naresh (time budget), Pavitra Lokesh (time budget), Rohini (time budget)
+88 photos, 23 missing: Kanta Rao, Sobhan Babu, Naveen Polishetty, Krishna Kumari, Sharada, Soundarya, Raasi, Rao Gopal Rao, Jaya Prakash Reddy, M. S. Narayana, Venu Madhav, Nutan Prasad, Prabhakar Reddy, Satya, Rahul Ramakrishna, Naresh, Balakrishna (licence: GODL-India), Rajasekhar (licence: GODL-India), Pawan Kalyan (licence: GODL-India), Savitri (licence: GODL-India), Allu Ramalingaiah (licence: GODL-India), Murali Mohan (licence: GODL-India), Sarath Babu (licence: GODL-India)
