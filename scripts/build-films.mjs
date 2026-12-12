@@ -88,7 +88,7 @@ function parse(html, pageYear) {
     if (ch.h !== undefined) { const y = yearIn(ch.h); if (y) headingYear = y; continue; }
     const g = grid(ch.t); if (!g.length) continue;
     // header row = first row that is all <th> and names a title column
-    let hi = g.findIndex(r => r.length && r.every(c => c && c.th) && r.some(c => /title|film/i.test(text(c.html))));
+    let hi = g.findIndex(r => r.length && r.filter(c => c && c.th).length >= 2 && r.some(c => c && c.th && /^(title|film|films|movie)\b/i.test(text(c.html))));
     if (hi < 0) continue;
     const head = g[hi].map(c => text(c.html).toLowerCase());
     const col = (...w) => head.findIndex(h => has(h, ...w));
@@ -96,6 +96,8 @@ function parse(html, pageYear) {
     const iY = col('year'), iO = col('opening', 'release', 'date'), iG = col('genre');
     if (iT < 0) continue;
     for (const r of g.slice(hi + 1)) {
+      const uniq = [...new Set(r.filter(Boolean))];
+      if (uniq.length === 1) { const tx = text(uniq[0].html); const yy = yearIn(tx); if (yy && tx.length < 12) headingYear = yy; continue; }
       const tc = r[iT]; if (!tc || (tc.th && r.every(c => c && c.th))) continue;
       let title = text(tc.html).split('\n')[0].replace(/[†‡*]+$/, '').trim();
       if (!title || title.length > 90 || /^(title|film)$/i.test(title)) continue;
@@ -136,6 +138,23 @@ async function main() {
       if (html) { pages++; const got = parse(html, null); all.push(...got.map(x => ({ ...x, src: 'decade' }))); console.log(`${d}s: ${got.length} films`); }
       await sleep(1200);
     }
+  }
+  // Wikidata adds the films the Wikipedia lists miss, and fills empty cast or director.
+  if (process.argv.includes('--from-raw')) {
+    const { readdirSync, readFileSync } = await import('node:fs');
+    const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'raw');
+    const wd = readdirSync(dir).filter(f => /^wikidata-\d+\.json$/.test(f)).flatMap(f => JSON.parse(readFileSync(join(dir, f), 'utf8')));
+    const base = t => t.toLowerCase().replace(/\(.*?\)/g, '').split(':')[0].replace(/[^a-z0-9]/g, '');
+    const have = new Map(); all.forEach(f => { for (const dy of [-1, 0, 1]) { const k = base(f.t) + ':' + (f.y + dy); if (!have.has(k)) have.set(k, f); } });
+    let added = 0, filled = 0;
+    for (const w of wd) {
+      if (!w.t || !w.y || /^Q\d+$/.test(w.t)) continue;
+      const hit = have.get(base(w.t) + ':' + w.y);
+      if (hit) { if (!hit.c.length && w.c.length) { hit.c = w.c.slice(0, 12); filled++; } if (!hit.d.length && w.d.length) { hit.d = w.d.slice(0, 3); filled++; } continue; }
+      const f = { t: w.t.replace(/\s*\((\d{4} )?film\)$/i, ''), y: w.y, d: w.d.slice(0, 3), c: w.c.slice(0, 12), src: 'wikidata' };
+      all.push(f); added++; for (const dy of [-1, 0, 1]) have.set(base(f.t) + ':' + (f.y + dy), f);
+    }
+    console.log(`Wikidata: ${wd.length} films read, ${added} added, ${filled} gaps filled`);
   }
   // de-duplicate on title + year; prefer year pages, then the record with the most cast
   const key = f => f.t.toLowerCase().replace(/[^a-z0-9]/g, '') + ':' + f.y;
