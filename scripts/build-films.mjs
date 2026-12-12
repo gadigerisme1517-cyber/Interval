@@ -5,6 +5,7 @@
 // Data: Wikipedia, CC BY-SA 4.0. Credit "Film data: Wikipedia" on the site.
 
 import { writeFileSync } from 'node:fs';
+import { extract } from './cast-extract.mjs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -123,7 +124,7 @@ const CANON = new Map();
 const canon = n => CANON.get(tok(n)) || n.trim();
 // Spelling-proof key: "Chatrapathi" = "Chhatrapati", "Baahubali 2: The Conclusion" = "Baahubali: The Conclusion".
 const skel = t => t.toLowerCase().replace(/\(.*?\)/g, '').replace(/\bthe\b|\bpart\b|[0-9]/g, '').replace(/[^a-z]/g, '').replace(/h/g, '').replace(/(.)\1+/g, '$1');
-const splitNames = s => s.split(/\n|,|;|\band\b/).map(x => x.replace(/\(.*?\)/g, '').trim()).filter(x => x && x.length > 1 && !/^(n\/a|tba|tbd|-)$/i.test(x));
+const splitNames = s => s.split(/\n|,|;|\band\b/).filter(x => !/\((?:[^)]*\b)?(voice|narrat)/i.test(x)).map(x => x.replace(/\(.*?\)/g, '').trim()).filter(x => x && x.length > 1 && !/^(n\/a|tba|tbd|-)$/i.test(x));
 const yearIn = s => { const m = String(s).match(/\b(19[3-9]\d|20[0-4]\d)\b/); return m ? +m[1] : null; };
 
 function parse(html, pageYear) {
@@ -194,7 +195,11 @@ async function main() {
     const artFile = join(dir, 'articles.json');
     if (existsSync(artFile)) {
       const art = JSON.parse(readFileSync(artFile, 'utf8')); let n = 0;
-      for (const f of all) { const a = f.w && art[f.w]; if (!a) continue; union(f.c, a.c || []); if (!f.d.length && a.d && a.d.length) f.d = a.d.slice(0, 3); n++; }
+      for (const f of all) {
+        let a = f.w && art[f.w]; if (!a) continue;
+        if (a.cs || a.st) { const re = extract(`{{Infobox film\n| starring = ${a.st || ''}\n| director = ${(a.d || []).map(x => '[[' + x + ']]').join(', ')}\n}}\n== Cast ==\n${a.cs || ''}\n== End ==`); a = { c: re.c.length ? re.c : a.c, d: a.d }; }
+        union(f.c, a.c || []); if (!f.d.length && a.d && a.d.length) f.d = a.d.slice(0, 3); f.art = (a.c || []).length >= 3; n++;
+      }
       console.log(`Articles: full cast merged for ${n} films`);
     }
     const wd = readdirSync(dir).filter(f => /^wikidata-\d+\.json$/.test(f)).flatMap(f => JSON.parse(readFileSync(join(dir, f), 'utf8')));
@@ -203,7 +208,7 @@ async function main() {
     for (const w of wd) {
       if (!w.t || !w.y || /^Q\d+$/.test(w.t)) continue;
       const hit = have.get(skel(w.t) + ':' + w.y);
-      if (hit) { const n0 = hit.c.length; union(hit.c, w.c); if (hit.c.length > n0) grown++; if (!hit.d.length && w.d.length) hit.d = w.d.slice(0, 3); continue; }
+      if (hit) { const n0 = hit.c.length; if (!hit.art) union(hit.c, w.c); if (hit.c.length > n0) grown++; if (!hit.d.length && w.d.length) hit.d = w.d.slice(0, 3); continue; }
       const f = { t: w.t.replace(/\s*\((\d{4} )?film\)$/i, ''), y: w.y, d: w.d.slice(0, 3), c: [...w.c], src: 'wikidata' };
       all.push(f); added++; for (const dy of [-1, 0, 1]) have.set(skel(f.t) + ':' + (f.y + dy), f);
     }
@@ -218,7 +223,7 @@ async function main() {
   const score = f => (f.src === 'year' ? 100 : 0) + f.c.length + (f.d.length ? 5 : 0);
   const map = new Map();
   for (const f of all) { const k = key(f); const o = map.get(k); if (!o || score(f) > score(o)) map.set(k, f); }
-  const films = [...map.values()].map(({ src, w, ...f }) => f).sort((a, b) => a.y - b.y || a.t.localeCompare(b.t));
+  const films = [...map.values()].map(({ src, w, art, ...f }) => f).sort((a, b) => a.y - b.y || a.t.localeCompare(b.t));
   const byDecade = {}; films.forEach(f => { const d = Math.floor(f.y / 10) * 10; byDecade[d] = (byDecade[d] || 0) + 1; });
   writeFileSync(OUT, JSON.stringify({ source: 'Wikipedia, CC BY-SA 4.0', built: new Date().toISOString(), count: films.length, films }));
   console.log(`\nDone: ${films.length} films from ${pages} pages -> ${OUT}`);
