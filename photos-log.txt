@@ -1,0 +1,152 @@
+debug 200 {"batchcomplete":true,"query":{"pages":[{"pageid":222907,"ns":0,"title":"N. T. Rama Rao","pageimage":"N._T._Rama_Rao,_1952.jpg","description":"Indian actor and former Chief Minister of Andhra Pradesh (1923–1996)","descriptionsource":"local"}]}}
+debug 200 {"batchcomplete":true,"query":{"normalized":[{"fromencoded":false,"from":"File:N._T._Rama_Rao,_1952.jpg","to":"File:N. T. Rama Rao, 1952.jpg"}],"pages":[{"ns":6,"title":"File:N. T. Rama Rao, 1952.jpg","missing":true,"known":true,"imagerepository":"shared","imageinfo":[{"thumburl":"https://thumb.wiki
+ok N. T. Rama Rao -> N._T._Rama_Rao,_1952.jpg | Public domain
+debug 200 {"batchcomplete":true,"query":{"pages":[{"ns":0,"title":"Akkineni Nageswara Rao (actor)","missing":true}]}}
+ok Akkineni Nageswara Rao -> A.Nageswara_Rao.jpg | Public domain
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+ok Krishnam Raju -> Uppalapati_Krishnam_Raju.jpg | CC BY-SA 3.0
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+ok Nagarjuna -> Nagarjuna_Akkineni_at_ANR_Awards.jpg | CC BY 3.0
+ok Venkatesh -> Venkatesh_Daggubati_at_ANR_Awards.jpg | CC BY 3.0
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+ok Jagapathi Babu -> Jagapathi_Babu_at_62nd_Filmfare_awards_south.jpg | CC BY 3.0
+ok Srikanth -> Meka_Srikanth_CCL.jpg | CC BY 3.0
+ok Ravi Teja -> Ravi_Teja_in_Dhamaka_promotions_2022_(cropped).png | CC BY 3.0
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+ok NTR Jr -> NTR_Jr._(2026).jpg | CC BY 4.0
+ok Prabhas -> Prabhas_at_Saaho_Pre_release_event_(cropped).jpg | CC BY 3.0
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+ok Ram Charan -> Ram_Charan_at_Game_Changer_trailer_launch.jpg | CC BY 3.0
+ok Nani -> Nani_at_an_interview_for_film_companion_(cropped).png | CC BY 3.0
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+ok Ram Pothineni -> Ram_Pothineni_(cropped).jpg | CC BY-SA 4.0
+ok Nithiin -> Actor_Nithiin.png | CC BY 3.0
+ok Gopichand -> Gopichand.png | CC BY 3.0
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+ok Naga Chaitanya -> Naga_Chaitanya_(cropped).jpg | CC BY 4.0
+ok Sai Durgha Tej -> Sai_6.jpg | CC BY-SA 4.0
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+ok Kalyan Ram -> Kalyan_Ram.png | CC BY 3.0
+ok Allari Naresh -> Allari_Naresh_at_Ugram_pressmeet.jpg | CC BY 3.0
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+http 429
+ok Rana Daggubati -> Rana_Daggubati_by_Gage_Skidmore.jpg | CC BY-SA 3.0
+http 429
+http 429
+http 429
+
+20 photos, 92 missing: Kanta Rao, Krishna, Sobhan Babu, Chiranjeevi, Balakrishna (licence: GODL-India), Mohan Babu, Rajasekhar, Mahesh Babu, Pawan Kalyan (licence: GODL-India), Allu Arjun, Vijay Deverakonda, Sharwanand, Varun Tej, Sudheer Babu, Naveen Polishetty, Vishwak Sen, Savitri (time budget), Jamuna (time budget), Anjali Devi (time budget), Krishna Kumari (time budget), Vanisri (time budget), Sharada (time budget), Jayasudha (time budget), Jaya Prada (time budget), Sridevi (time budget), Vijayashanti (time budget), Radha (time budget), Bhanupriya (time budget), Ramya Krishnan (time budget), Soundarya (time budget), Roja (time budget), Meena (time budget), Simran (time budget), Raasi (time budget), Bhumika Chawla (time budget), Trisha (time budget), Shriya Saran (time budget), Genelia (time budget), Ileana (time budget), Anushka Shetty (time budget), Kajal Aggarwal (time budget), Tamannaah (time budget), Samantha (time budget), Shruti Haasan (time budget), Nithya Menen (time budget), Rakul Preet Singh (time budget), Pooja Hegde (time budget), Rashmika Mandanna (time budget), Keerthy Suresh (time budget), Sai Pallavi (time budget), Sreeleela (time budget), Mrunal Thakur (time budget), Brahmanandam (time budget), Prakash Raj (time budget), Kota Srinivasa Rao (time budget), Rao Ramesh (time budget), Ali (time budget), Sunil (time budget), Posani Krishna Murali (time budget), Tanikella Bharani (time budget), Rajendra Prasad (time budget), Kaikala Satyanarayana (time budget), Rao Gopal Rao (time budget), Allu Ramalingaiah (time budget), Murali Mohan (time budget), Chandra Mohan (time budget), Jaya Prakash Reddy (time budget), M. S. Narayana (time budget), Venu Madhav (time budget), Vennela Kishore (time budget), Raghu Babu (time budget), Ashish Vidyarthi (time budget), Sayaji Shinde (time budget), Nassar (time budget), Sarath Babu (time budget), Gollapudi Maruti Rao (time budget), Nutan Prasad (time budget), Suthivelu (time budget), Annapurna (time budget), Rama Prabha (time budget), Suryakantham (time budget), Prabhakar Reddy (time budget), Mohan Babu (time budget), Nagendra Babu (time budget), Brahmaji (time budget), Srinivasa Reddy (time budget), Satya (time budget), Priyadarshi (time budget), Rahul Ramakrishna (time budget), Naresh (time budget), Pavitra Lokesh (time budget), Rohini (time budget)
