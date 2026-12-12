@@ -1,0 +1,143 @@
+// Interval film database builder.
+// Reads Wikipedia's "List of Telugu films of <year>" pages (falling back to the
+// decade pages for early years) and writes films.json next to index.html.
+// Node 18 or newer. No packages needed.  Run:  node scripts/build-films.mjs
+// Data: Wikipedia, CC BY-SA 4.0. Credit "Film data: Wikipedia" on the site.
+
+import { writeFileSync } from 'node:fs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { dirname, join } from 'node:path';
+
+const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'films.json');
+const API = 'https://en.wikipedia.org/w/api.php';
+const UA = 'IntervalFilmDB/1.0 (Telugu film community site; contact via GitHub repo)';
+const FIRST = 1931, LAST = new Date().getFullYear() + 1;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function page(title) {
+  const url = `${API}?action=parse&format=json&formatversion=2&prop=text&redirects=1&page=${encodeURIComponent(title)}`;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': UA } });
+      if (res.status === 429) { await sleep(3000 * (attempt + 1)); continue; }
+      const j = await res.json();
+      if (j.error) return null;           // page does not exist
+      return j.parse.text;
+    } catch (e) { await sleep(1500); }
+  }
+  return null;
+}
+
+// ---------- HTML helpers ----------
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '-', mdash: '-' };
+function text(html) {
+  return html
+    .replace(/<sup[\s\S]*?<\/sup>/gi, '')            // reference markers
+    .replace(/<style[\s\S]*?<\/style>/gi, '')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/(li|p|div)>/gi, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENT[n.toLowerCase()] ?? m)
+    .replace(/\[\d+\]|\[[a-z]\]/gi, '')
+    .replace(/[ \t ]+/g, ' ')
+    .trim();
+}
+const attr = (tag, name) => { const m = tag.match(new RegExp(name + '\\s*=\\s*"?(\\d+)', 'i')); return m ? +m[1] : 1; };
+
+// Split the page into ordered chunks of headings and wikitables.
+function chunks(html) {
+  const out = []; const re = /<h([2-4])[^>]*>([\s\S]*?)<\/h\1>|<table[^>]*class="[^"]*wikitable[^"]*"[^>]*>([\s\S]*?)<\/table>/gi;
+  let m; while ((m = re.exec(html))) {
+    if (m[1]) out.push({ h: text(m[2]) }); else out.push({ t: m[3] });
+  }
+  return out;
+}
+
+// Turn a table into a grid, honouring rowspan and colspan.
+function grid(tableHtml) {
+  const rows = []; const span = []; // span[col] = {left, value, th}
+  const trs = tableHtml.match(/<tr[\s\S]*?<\/tr>/gi) || [];
+  for (const tr of trs) {
+    const cells = [...tr.matchAll(/<(t[hd])([^>]*)>([\s\S]*?)(?=<t[hd][\s>]|<\/tr>)/gi)].map(m => ({
+      th: m[1].toLowerCase() === 'th', rs: attr(m[2], 'rowspan'), cs: attr(m[2], 'colspan'), html: m[3]
+    }));
+    const row = []; let col = 0, ci = 0;
+    while (ci < cells.length || (span[col] && span[col].left > 0)) {
+      if (span[col] && span[col].left > 0) { row[col] = span[col].cell; span[col].left--; col++; continue; }
+      const c = cells[ci++]; if (!c) break;
+      for (let k = 0; k < c.cs; k++) {
+        row[col + k] = c;
+        if (c.rs > 1) span[col + k] = { left: c.rs - 1, cell: c };
+      }
+      col += c.cs;
+    }
+    rows.push(row);
+  }
+  return rows;
+}
+
+const has = (s, ...w) => w.some(x => s.includes(x));
+const splitNames = s => s.split(/\n|,|;|\band\b/).map(x => x.replace(/\(.*?\)/g, '').trim()).filter(x => x && x.length > 1 && !/^(n\/a|tba|tbd|-)$/i.test(x));
+const yearIn = s => { const m = String(s).match(/\b(19[3-9]\d|20[0-4]\d)\b/); return m ? +m[1] : null; };
+
+function parse(html, pageYear) {
+  const films = []; let headingYear = null;
+  for (const ch of chunks(html)) {
+    if (ch.h !== undefined) { const y = yearIn(ch.h); if (y) headingYear = y; continue; }
+    const g = grid(ch.t); if (!g.length) continue;
+    // header row = first row that is all <th> and names a title column
+    let hi = g.findIndex(r => r.length && r.every(c => c && c.th) && r.some(c => /title|film/i.test(text(c.html))));
+    if (hi < 0) continue;
+    const head = g[hi].map(c => text(c.html).toLowerCase());
+    const col = (...w) => head.findIndex(h => has(h, ...w));
+    const iT = col('title', 'film'), iD = col('director'), iC = col('cast', 'starring', 'actors');
+    const iY = col('year'), iO = col('opening', 'release', 'date'), iG = col('genre');
+    if (iT < 0) continue;
+    for (const r of g.slice(hi + 1)) {
+      const tc = r[iT]; if (!tc || (tc.th && r.every(c => c && c.th))) continue;
+      let title = text(tc.html).split('\n')[0].replace(/[†‡*]+$/, '').trim();
+      if (!title || title.length > 90 || /^(title|film)$/i.test(title)) continue;
+      const year = (iY >= 0 && r[iY] && yearIn(text(r[iY].html))) || (iO >= 0 && r[iO] && yearIn(text(r[iO].html))) || headingYear || pageYear;
+      if (!year) continue;
+      const director = iD >= 0 && r[iD] ? splitNames(text(r[iD].html)).slice(0, 3) : [];
+      const cast = iC >= 0 && r[iC] ? splitNames(text(r[iC].html)).slice(0, 12) : [];
+      const genres = iG >= 0 && r[iG] ? text(r[iG].html).split(/[\n,/]/).map(x => x.trim()).filter(Boolean).slice(0, 3) : [];
+      films.push({ t: title, y: year, d: director, c: cast, ...(genres.length ? { g: genres } : {}) });
+    }
+  }
+  return films;
+}
+
+// ---------- run ----------
+export { parse, grid, text };
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
+async function main() {
+const all = []; const doneDecade = new Set(); let pages = 0;
+for (let y = FIRST; y <= LAST; y++) {
+  let html = await page(`List of Telugu films of ${y}`); let fromDecade = false;
+  if (!html) {
+    const dec = Math.floor(y / 10) * 10;
+    if (doneDecade.has(dec)) continue;
+    doneDecade.add(dec); fromDecade = true;
+    html = await page(`List of Telugu films of the ${dec}s`);
+    if (!html) { console.log(`${y}: no page`); continue; }
+  }
+  pages++;
+  const got = parse(html, fromDecade ? null : y);
+  all.push(...got);
+  console.log(`${fromDecade ? 'decade ' + Math.floor(y / 10) * 10 + 's' : y}: ${got.length} films`);
+  await sleep(250);
+}
+
+// de-duplicate on title + year, keep the record with the most cast
+const key = f => f.t.toLowerCase().replace(/[^a-z0-9]/g, '') + ':' + f.y;
+const map = new Map();
+for (const f of all) { const k = key(f); const o = map.get(k); if (!o || f.c.length > o.c.length) map.set(k, f); }
+const films = [...map.values()].sort((a, b) => a.y - b.y || a.t.localeCompare(b.t));
+
+writeFileSync(OUT, JSON.stringify({ source: 'Wikipedia, CC BY-SA 4.0', built: new Date().toISOString(), count: films.length, films }));
+console.log(`\nDone: ${films.length} films from ${pages} pages -> ${OUT}`);
+if (films.length < 1000) console.error("WARNING: fewer than 1000 films. Check the log above.");
+}
